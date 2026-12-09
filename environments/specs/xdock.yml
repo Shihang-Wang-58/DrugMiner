@@ -1,0 +1,25 @@
+name: xdock
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - rdkit
+  - pdbfixer
+  - openmm
+  - biopython
+  - vina
+  - fpocket
+  - openbabel
+  - numpy
+  - scipy
+  - pandas
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - pyyaml
+  - pip:
+      - meeko==0.7.1
+      - rcsb-api==1.7.3
+      - tmtools==0.3.0
+      - requests

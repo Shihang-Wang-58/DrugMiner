@@ -1,0 +1,18 @@
+{
+  "backend": "backend",
+  "frontend": "frontend",
+  "database": "data/database/drugminer.sqlite3",
+  "attachments": "data/attachments",
+  "datasets": "data/datasets",
+  "ouroboros_weights": "weights/ouroboros",
+  "boltz_weights": "weights/boltz",
+  "boltz_cache": "cache/boltz",
+  "xdock": "external/xdock",
+  "boltz": "external/boltz",
+  "vina": "external/vina/vina",
+  "jobs": "runtime/jobs",
+  "results": "runtime/results",
+  "logs": "runtime/logs",
+  "backups": "runtime/backups",
+  "molecular_features": "cache/molecular_features"
+}

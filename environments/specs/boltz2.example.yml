@@ -1,0 +1,12 @@
+# Separate from the main DrugMiner scientific runtime.
+name: boltz2
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - torch==2.7.1
+      - numpy==1.26.4
+      - rdkit==2025.3.3
+      - boltz==2.2.0

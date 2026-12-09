@@ -1,0 +1,96 @@
+#!/usr/bin/env python3
+"""Launch DrugMiner from any directory, using resources under this root."""
+import json
+import os
+from pathlib import Path
+import platform
+import shutil
+import subprocess
+import sys
+
+ROOT = Path(__file__).resolve().parent
+
+
+def local_settings():
+    path = ROOT / "config/local-runtime.json"
+    if path.exists():
+        data = json.loads(path.read_text())
+        if data.get("hostname") == platform.node():
+            return data
+    return {}
+
+
+def conda_python(name):
+    conda = os.getenv("CONDA_EXE") or shutil.which("conda")
+    if conda:
+        result = subprocess.run([conda, "info", "--base"], capture_output=True, text=True, timeout=20)
+        if result.returncode == 0:
+            path = Path(result.stdout.strip()) / "envs" / name / "bin/python"
+            if path.is_file():
+                return str(path)
+    return None
+
+
+def main():
+    arguments = sys.argv[1:]
+    commands = "init | api | frontend | preview | build | agent | worker | mcp | doctor | check | paths | service"
+    if not arguments or arguments[0] in {"-h", "--help", "help"}:
+        print("Usage: ./drugminer [" + commands + "] [arguments]")
+        return 0
+    command, rest = arguments[0], arguments[1:]
+    local = local_settings()
+    environment = os.environ.copy()
+    environment["DRUGMINER_ROOT"] = str(ROOT)
+    environment.setdefault("PYTHONPYCACHEPREFIX", str(ROOT / "cache/python"))
+    environment["DRUGMINER_ENV_FILE"] = str(ROOT / "config/.env")
+    if command == "init":
+        os.execve(sys.executable, [sys.executable, str(ROOT / "scripts/init_local.py")] + rest, environment)
+    if command == "paths":
+        layout = json.loads((ROOT / "config/layout.json").read_text())
+        print(json.dumps({key: str(ROOT / value) for key, value in layout.items()}, indent=2))
+        return 0
+    if command == "check":
+        os.execve(sys.executable, [sys.executable, str(ROOT / "scripts/check_layout.py")] + rest, environment)
+    if command == "service":
+        os.execve(sys.executable, [sys.executable, str(ROOT / "scripts/service.py")] + rest, environment)
+    node = environment.get("DRUGMINER_NODE") or local.get("node") or shutil.which("node")
+    if node and Path(node).is_file():
+        environment["DRUGMINER_NODE"] = node
+        environment["PATH"] = str(Path(node).parent) + os.pathsep + environment.get("PATH", "")
+    if command in {"frontend", "preview", "build"}:
+        if not node or not Path(node).is_file():
+            raise SystemExit("Node >=24.14.1 is required; set DRUGMINER_NODE or install Node on PATH.")
+        version = subprocess.check_output([node, "--version"], text=True).strip().lstrip("v")
+        if tuple(int(part) for part in version.split(".")[:3]) < (24, 14, 1):
+            raise SystemExit("Node >=24.14.1 is required; selected version: " + version)
+        vite = ROOT / "frontend/node_modules/vite/bin/vite.js"
+        if not vite.is_file():
+            raise SystemExit("Frontend dependencies are missing. See environments/README.md.")
+        environment.setdefault("VITE_API_URL", "/api")
+        os.chdir(ROOT / "frontend")
+        action = [] if command == "frontend" else [command]
+        os.execve(node, [node, str(vite)] + action + rest, environment)
+    if command not in {"api", "agent", "worker", "mcp", "doctor"}:
+        raise SystemExit("Unknown command. Available: " + commands)
+    python = environment.get("DRUGMINER_PYTHON") or local.get("python")
+    if not python or not Path(python).is_file():
+        python = conda_python(environment.get("DRUGMINER_CONDA_ENV", "drugminer"))
+    if not python and (os.getenv("VIRTUAL_ENV") or os.getenv("CONDA_PREFIX")):
+        python = sys.executable
+    if not python:
+        raise SystemExit("API environment not found. Set DRUGMINER_PYTHON or activate a Python environment or set DRUGMINER_PYTHON.")
+    environment["PATH"] = str(Path(python).parent) + os.pathsep + environment.get("PATH", "")
+    for variable, key, env_name in [
+        ("BOLTZ2_PYTHON", "boltz_python", "boltz2"),
+        ("XDOCK_PYTHON", "xdock_python", "xdock"),
+    ]:
+        candidate = environment.get(variable) or local.get(key)
+        if not candidate or not Path(candidate).is_file():
+            candidate = conda_python(env_name)
+        if candidate:
+            environment[variable] = candidate
+    os.execve(python, [python, str(ROOT / "scripts/runtime.py"), command] + rest, environment)
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

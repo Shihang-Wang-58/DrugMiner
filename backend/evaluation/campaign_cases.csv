@@ -1,0 +1,19 @@
+case_id,campaign_type,title,objective,disease,targets,candidate_smiles,hypothesis_limit,review_policy,review_status
+CMP01,evidence_review,EGFR resistance evidence,Review traceable evidence for acquired EGFR inhibitor resistance,non-small cell lung cancer,EGFR,,1,strict,draft
+CMP02,evidence_review,PARP1 resistance evidence,Review documented mechanisms of PARP1 inhibitor resistance,ovarian cancer,PARP1,,1,strict,draft
+CMP03,evidence_review,WEE1 landscape,Review WEE1 target activity and clinical research evidence,solid tumors,WEE1,,1,standard,draft
+CMP04,evidence_review,hERG assessment evidence,Review evidence and standards for small-molecule hERG liability,cardiac safety,KCNH2,,1,standard,draft
+CMP05,hypothesis_discovery,EGFR resistance hypotheses,Generate falsifiable hypotheses for retained activity against EGFR resistance variants,non-small cell lung cancer,EGFR,,3,strict,draft
+CMP06,hypothesis_discovery,CDK2 selectivity hypotheses,Generate evidence-linked hypotheses for CDK2 selectivity,cancer,CDK2,,3,standard,draft
+CMP07,hypothesis_discovery,KRAS G12C follow-up,Generate structure-aware hypotheses for KRAS G12C computational follow-up,cancer,KRAS,,3,strict,draft
+CMP08,hypothesis_discovery,Broad-spectrum kinase case,Test whether an EGFR and ERBB2 broad-spectrum objective is evidence-supported,cancer,EGFR;ERBB2,,5,standard,draft
+CMP09,candidate_triage,Aspirin ibuprofen triage,Validate and compare two prespecified anti-inflammatory compounds,inflammation,PTGS1;PTGS2,CC(=O)Oc1ccccc1C(=O)O;CC(C)Cc1ccc(cc1)[C@@H](C)C(=O)O,1,strict,draft
+CMP10,candidate_triage,EGFR candidate triage,Triage prespecified EGFR candidates while separating predictions from measurements,non-small cell lung cancer,EGFR,COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1,1,strict,draft
+CMP11,candidate_triage,Solubility-aware triage,Triage candidates against explicit solubility and validity criteria,lead optimization,,,1,standard,draft
+CMP12,candidate_triage,Multi-target candidate triage,Compare prespecified candidates across an EGFR and ERBB2 objective,cancer,EGFR;ERBB2,,1,strict,draft
+CMP13,evidence_review,BRAF resistance evidence,Review traceable evidence for BRAF inhibitor resistance in melanoma,melanoma,BRAF,,1,strict,draft
+CMP14,evidence_review,IDH1 inhibitor evidence,Review measured and clinical evidence for mutant IDH1 inhibition,acute myeloid leukemia,IDH1,,1,standard,draft
+CMP15,hypothesis_discovery,BRAF resistance hypotheses,Generate falsifiable structure-aware hypotheses for BRAF inhibitor resistance,melanoma,BRAF,,3,strict,draft
+CMP16,hypothesis_discovery,PARP1 WEE1 combination hypotheses,Generate evidence-linked and falsifiable hypotheses for a PARP1 and WEE1 combination objective,ovarian cancer,PARP1;WEE1,,3,strict,draft
+CMP17,candidate_triage,Kinase reference triage,Triage prespecified kinase reference compounds using explicit evidence and prediction boundaries,cancer,EGFR;BRAF,,1,strict,draft
+CMP18,candidate_triage,Permeability-aware triage,Triage prespecified lead candidates against validity permeability and solubility evidence,lead optimization,,,1,standard,draft

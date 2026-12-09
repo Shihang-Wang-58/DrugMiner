@@ -1,0 +1,4 @@
+# Add only this package to the existing Python 3.9 scientific environment.
+# It is compatible with the NumPy/Pandas/RDKit pins in scientific-cu121.txt.
+xgboost==2.1.4
+

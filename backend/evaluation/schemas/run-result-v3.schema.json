@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://drugminer.local/schemas/run-result-v3.schema.json",
+  "title": "DrugMiner RunResult v3",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "run_id",
+    "benchmark_id",
+    "case_id",
+    "suite",
+    "split",
+    "category",
+    "variant",
+    "model_profile",
+    "repeat",
+    "random_seed",
+    "status",
+    "started_at",
+    "finished_at",
+    "wall_seconds",
+    "input_digest",
+    "response",
+    "trace",
+    "metrics",
+    "error",
+    "artifacts",
+    "warnings"
+  ],
+  "properties": {
+    "schema_version": {"const": "3.0"},
+    "run_id": {"type": "string", "format": "uuid"},
+    "benchmark_id": {"type": "string", "minLength": 1},
+    "case_id": {"type": "string", "minLength": 1},
+    "suite": {"type": "string", "minLength": 1},
+    "split": {"type": "string"},
+    "category": {"type": "string"},
+    "variant": {"type": "string", "minLength": 1},
+    "model_profile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["profile_id", "fingerprint", "provider", "model", "parameters"],
+      "properties": {
+        "profile_id": {"type": "string"},
+        "fingerprint": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "provider": {"type": "string"},
+        "model": {"type": "string"},
+        "endpoint": {"type": ["string", "null"]},
+        "parameters": {"type": "object"},
+        "pricing": {
+          "type": "object",
+          "properties": {
+            "input_usd_per_million": {"type": "number", "minimum": 0},
+            "output_usd_per_million": {"type": "number", "minimum": 0}
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    "repeat": {"type": "integer", "minimum": 1},
+    "random_seed": {"type": "integer"},
+    "status": {
+      "type": "string",
+      "enum": ["completed", "failed", "skipped"]
+    },
+    "started_at": {"type": "string", "format": "date-time"},
+    "finished_at": {"type": "string", "format": "date-time"},
+    "wall_seconds": {"type": "number", "minimum": 0},
+    "input_digest": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "response": {"type": "string"},
+    "trace": {"type": "object"},
+    "metrics": {"type": "object"},
+    "error": {"type": ["string", "null"]},
+    "artifacts": {
+      "type": "array",
+      "items": {"type": "object"}
+    },
+    "warnings": {
+      "type": "array",
+      "items": {"type": "string"}
+    }
+  }
+}

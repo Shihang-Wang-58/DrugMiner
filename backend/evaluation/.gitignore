@@ -1,0 +1,7 @@
+external_data/
+results/
+reviews/
+private/
+*.sealed.jsonl
+docking_cases.csv
+__pycache__/

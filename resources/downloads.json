@@ -1,0 +1,53 @@
+{
+  "checked_at": "2026-12-09",
+  "ouroboros_m1c": {
+    "repository": "https://github.com/Wang-Lin-boop/Ouroboros",
+    "page": "https://zhanggroup.org/Ouroboros/",
+    "urls": [
+      "https://aideepmed.com/Ouroboros/Ouroboros_M1c.zip",
+      "https://zhanggroup.org/Ouroboros/Ouroboros_M1c.zip"
+    ],
+    "head_status": 200,
+    "archive_bytes": 818505259,
+    "verification": "HEAD on both endpoints; bounded ZIP central-directory read; no complete weight download",
+    "destination": "weights/ouroboros/Ouroboros_M1c",
+    "zip_has_top_level_folder": false,
+    "files": ["encoder_config.json", "feat_stat.csv", "feat_stat.png", "Generator.pt", "generator_config.json", "MolEncoder.pt", "Pooling.pt", "pooling_config.json", "vocabularies.json"],
+    "contains_caco2": false,
+    "upstream_archive_sha256": null
+  },
+  "property_predictors": {
+    "included": [],
+    "verified_public_download": null,
+    "destination": "weights/ouroboros/Ouroboros_M1c/<predictor-name>",
+    "files": ["Decoder.pt", "Projector.pt", "model_config.json", "predictor.json"]
+  },
+  "boltz2": {
+    "repository": "https://github.com/jwohlwend/boltz",
+    "tag": "v2.2.0",
+    "commit": "ac1c8582d61a728bee899451ff95e6e93be8922a",
+    "weights_page": "https://huggingface.co/boltz-community/boltz-2",
+    "setup": "Run scripts/prepare_boltz.py in the separate Boltz2 environment",
+    "weights_destination": "weights/boltz",
+    "ccd_destination": "cache/boltz"
+  },
+  "vina": {
+    "releases": "https://github.com/forlilab/AutoDock-Vina/releases",
+    "version": "1.2.7",
+    "linux_x86_64": "https://github.com/forlilab/AutoDock-Vina/releases/download/v1.2.7/vina_1.2.7_linux_x86_64",
+    "linux_aarch64": "https://github.com/forlilab/AutoDock-Vina/releases/download/v1.2.7/vina_1.2.7_linux_aarch64",
+    "destination": "external/vina/vina"
+  },
+  "xdock": {
+    "included": false,
+    "observed_license": "Proprietary",
+    "verified_public_download": null,
+    "configuration": ["XDOCK_HOME", "XDOCK_PYTHON"]
+  },
+  "compound_libraries": {
+    "included": [],
+    "destination": "data/datasets/compound_library",
+    "example": "examples/compounds.csv",
+    "sources": ["https://www.ebi.ac.uk/chembl/", "https://pubchem.ncbi.nlm.nih.gov/", "Licensed supplier catalogs"]
+  }
+}

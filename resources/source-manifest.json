@@ -1,0 +1,1481 @@
+{
+  "release": "2026-12-09",
+  "profile": "public-source",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 643,
+      "sha256": "90d881261995b933e1c33209c41681044a7c3b7519b6b51a787f735442c073e6"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1086,
+      "sha256": "35f60e42ab9d08aac6507af358a39ab8d1410915f88641fe54a16049c1221e17"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6134,
+      "sha256": "bea88ca9df5c188200226804649a6d8214a2ca34cb4717d266787c0c72db0b6d"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 1650,
+      "sha256": "08fe409ffee374c38d3129fe215711f362da321082a5fad2ef3ff4d4e605bf03"
+    },
+    {
+      "path": "backend/evaluation/.gitignore",
+      "bytes": 88,
+      "sha256": "a20c53de2e834d1094c6e2a74365c806ce40b2512c4dd7782b9494474997dec3"
+    },
+    {
+      "path": "backend/evaluation/__init__.py",
+      "bytes": 97,
+      "sha256": "a05dfd7b3861b42737896154f5a97fac147390216180cc21bfea8fb6831de026"
+    },
+    {
+      "path": "backend/evaluation/__main__.py",
+      "bytes": 60,
+      "sha256": "32dd4076dee664be17a045f47db93bcdf8e3f1f314fad0c4c024b859b76663c7"
+    },
+    {
+      "path": "backend/evaluation/adapters/__init__.py",
+      "bytes": 49,
+      "sha256": "38160eaf575ec67741fcc5f7f6b8021747ad74cfa29cd122f54cf40f59d75547"
+    },
+    {
+      "path": "backend/evaluation/adapters/labbench2_drugminer.py",
+      "bytes": 7773,
+      "sha256": "31c3691562826bba6523379b508eb48831b8b4f2eceb93380a2be035ab5bd998"
+    },
+    {
+      "path": "backend/evaluation/adapters/run_labbench2_pinned.py",
+      "bytes": 1292,
+      "sha256": "8497c94615b2fd232916283eb5ab2be694f82f29a1707be519351fd1fc6c6308"
+    },
+    {
+      "path": "backend/evaluation/adapters/run_rq_reliability.py",
+      "bytes": 11154,
+      "sha256": "54925695ffd3c00a9557188cf33af6d89adb70e2352a67dc3fb8b82782e153a2"
+    },
+    {
+      "path": "backend/evaluation/adapters/run_smdd_pinned.py",
+      "bytes": 1073,
+      "sha256": "5e45762e5419d5fcef657e1b1de07323c3e3c536ec6f3321b9ce91916bc488e8"
+    },
+    {
+      "path": "backend/evaluation/agent_dev_prompts.csv",
+      "bytes": 2499,
+      "sha256": "612a072bde7a178889642bba3ca389e2d693268480fd4ee6736bfe7af0fd172d"
+    },
+    {
+      "path": "backend/evaluation/agent_gold_template.csv",
+      "bytes": 3346,
+      "sha256": "28deace219f241b3937659878fa1f0bd1695f84fe34d2550f97de737dbbeeebe"
+    },
+    {
+      "path": "backend/evaluation/agent_prompts.csv",
+      "bytes": 5121,
+      "sha256": "ccaeaa72fc1ce1f9ad628e45e771bfe302322c9c24e78fedd1812284316e28a6"
+    },
+    {
+      "path": "backend/evaluation/agent_runner.py",
+      "bytes": 11437,
+      "sha256": "57502982879a244174bc9a074e5f60b5f757d758a1bf52ea42ecf5d5b788775f"
+    },
+    {
+      "path": "backend/evaluation/benchmark_config.json",
+      "bytes": 3915,
+      "sha256": "4a2212870b18d50d632fdd7a70fc66fb20d7fc07a629e545d96f92033849fedc"
+    },
+    {
+      "path": "backend/evaluation/campaign_cases.csv",
+      "bytes": 3101,
+      "sha256": "c1375f05f5b0e62a6aa3c7055380db666f06c935e1acb7e579bc6806a06250f7"
+    },
+    {
+      "path": "backend/evaluation/campaign_runner.py",
+      "bytes": 19104,
+      "sha256": "bd26d67bbbb0bdd56699d4283d141339f10c06c5471902c9b96f1986d8eefdb7"
+    },
+    {
+      "path": "backend/evaluation/case_review.py",
+      "bytes": 22395,
+      "sha256": "d3273d865f1282b56b030fb69220db6e5e5bc17c37eff6b39e59094868929950"
+    },
+    {
+      "path": "backend/evaluation/cases/README.md",
+      "bytes": 6208,
+      "sha256": "ce5f0013eadb0a8e35d72946499f933e3bf7352f3a0c5299bcc134de11d1653c"
+    },
+    {
+      "path": "backend/evaluation/cases/agent_dev.v3.jsonl",
+      "bytes": 18260,
+      "sha256": "2d7dc5061fffb3ac59cd80f2baa8a0703acc58255b79ead9bccaf6dbfaa51e1b"
+    },
+    {
+      "path": "backend/evaluation/cases/campaign.v3.jsonl",
+      "bytes": 27457,
+      "sha256": "fdff9d3c2ca4c8df15e3443e0b34afceaa1a97a60030da5b82a3688652353845"
+    },
+    {
+      "path": "backend/evaluation/cli.py",
+      "bytes": 18499,
+      "sha256": "2e8e09eb27e02c01e160c1b675d5158f33894d4581389d84325c85ec0b27fcc0"
+    },
+    {
+      "path": "backend/evaluation/contracts.py",
+      "bytes": 21862,
+      "sha256": "76182164509a1b44aa9451cdcd2987985efd1f9c954cced9411bc78e2eec9c39"
+    },
+    {
+      "path": "backend/evaluation/docking.py",
+      "bytes": 4737,
+      "sha256": "50c256bf6a860182a288b963f861625707fcc9d731a563cc53e52c2a98dacc14"
+    },
+    {
+      "path": "backend/evaluation/docking_cases_template.csv",
+      "bytes": 1013,
+      "sha256": "fcbc17466f3d59699cb407f5abf947bba81f2c99cb0c6fc5bc6b323a1f81f709"
+    },
+    {
+      "path": "backend/evaluation/docking_demo_cases.csv",
+      "bytes": 329,
+      "sha256": "5d04b0334517f53ae33a86ebead91b59abe1d72605599628ae5c0ae0012e05d3"
+    },
+    {
+      "path": "backend/evaluation/evidence_dev.csv",
+      "bytes": 462,
+      "sha256": "a0dd16aa8c2aa20437b5bc2b21069d7bc2d2984e7e8a74415ce1390f282e9065"
+    },
+    {
+      "path": "backend/evaluation/evidence_gold_template.csv",
+      "bytes": 1951,
+      "sha256": "24b5aac55ea2f2a68196683a5995c95ed51c2d9b9412ed1fb06919ecddc06f31"
+    },
+    {
+      "path": "backend/evaluation/external.py",
+      "bytes": 11427,
+      "sha256": "9df7b66ffa82552c18707d6f02a8629735e7b6d8d339608bd4b839c76fbcd81f"
+    },
+    {
+      "path": "backend/evaluation/external_suites.json",
+      "bytes": 2229,
+      "sha256": "a47b57672d08b7fdc83f23f09fed7748d98e11beef0aff87fd84743a806255f3"
+    },
+    {
+      "path": "backend/evaluation/labbench.py",
+      "bytes": 11414,
+      "sha256": "23d27c12d9040885c3e53d2ae5e85f8279b47947e8017e411d4732d3996998b0"
+    },
+    {
+      "path": "backend/evaluation/manifests/benchmark.example.json",
+      "bytes": 568,
+      "sha256": "35e6b9071a2d6079fe05e57e06e334d8a89166b1bb59cdb3644130f3b13baa0a"
+    },
+    {
+      "path": "backend/evaluation/model_profiles.json",
+      "bytes": 1817,
+      "sha256": "a7d192235eba516761980256dd9ee870aa605f96bfce327a4aadf1133c3b29ab"
+    },
+    {
+      "path": "backend/evaluation/qsar.py",
+      "bytes": 9861,
+      "sha256": "13d9cd66be340b5454e55003fe62c644bb3acd09277160d17001a5a71335eef7"
+    },
+    {
+      "path": "backend/evaluation/reliability.py",
+      "bytes": 11488,
+      "sha256": "b581f92aed6f7458912e20bd7b86342f3f9965abf7d85ca0af80501f6f60b8f8"
+    },
+    {
+      "path": "backend/evaluation/reporting.py",
+      "bytes": 8725,
+      "sha256": "6d5b4c6d831c1fd469acb31ef76d0d0da3b5c71f3f68d1b91f3a845a4a6a770b"
+    },
+    {
+      "path": "backend/evaluation/review.py",
+      "bytes": 14079,
+      "sha256": "86a67660801e39dbf7d137fd3977dcedaa33efc1c25119ffc214052c6edd78a8"
+    },
+    {
+      "path": "backend/evaluation/schemas/benchmark-case-v3.schema.json",
+      "bytes": 3801,
+      "sha256": "8f7d5ceb31a2b4bd1bf2398768715a401dd845a784105d214e901db236f1aa99"
+    },
+    {
+      "path": "backend/evaluation/schemas/model-profile-v3.schema.json",
+      "bytes": 1942,
+      "sha256": "34ad45670749a087084a5deefeebd8f0677f38040ee7ce5d4a395bc8f91d95fd"
+    },
+    {
+      "path": "backend/evaluation/schemas/run-result-v3.schema.json",
+      "bytes": 2508,
+      "sha256": "afd067f5377de1158e377f621aa010744eb81127178e4b57443253a4c4e8c933"
+    },
+    {
+      "path": "backend/evaluation/scoring.py",
+      "bytes": 11706,
+      "sha256": "91919924d7e13c417838ce6bf142870e889004de843aae2a34d2f7c4dd2fb72f"
+    },
+    {
+      "path": "backend/evaluation/smdd.py",
+      "bytes": 19198,
+      "sha256": "5dc437b58dbb5aaf80f43294e939d4798523ca3ebd48cf3e15f2987c47acfa77"
+    },
+    {
+      "path": "backend/evaluation/summarize.py",
+      "bytes": 789,
+      "sha256": "1f5937f3fbc8bcd01053a6925516f0a0692167856ded5b4e2b02b42881e157cb"
+    },
+    {
+      "path": "backend/ouroboros/BatchAdvancedModeling.py",
+      "bytes": 10293,
+      "sha256": "b278b8e638136709d93e6e6d7b3ea4f32a78c480257a09df958ea7906acbe2aa"
+    },
+    {
+      "path": "backend/ouroboros/BatchPropertyModeling.py",
+      "bytes": 7356,
+      "sha256": "ecc5c4f2de9da57c6a1b0a9a0c537d8edaac4ecc3b1280da3a490023b8807cbf"
+    },
+    {
+      "path": "backend/ouroboros/ChemicalCluster.py",
+      "bytes": 1498,
+      "sha256": "df84780e0dcf81917e94659aad1f22435c00016652d72e4047201ebb34e3ba32"
+    },
+    {
+      "path": "backend/ouroboros/ChemicalExploration.py",
+      "bytes": 4008,
+      "sha256": "7811ae50d65cbe8bf05cce21e433afef9def07158f5f1d24ea8433841447699e"
+    },
+    {
+      "path": "backend/ouroboros/ChemicalFusion.py",
+      "bytes": 3333,
+      "sha256": "ac2bc947bc25eeb535dedb0c93fb5a712a719ecea1d5885b49b2748578194133"
+    },
+    {
+      "path": "backend/ouroboros/ChemicalMigration.py",
+      "bytes": 3101,
+      "sha256": "033f55470855bc3041cacef7a54240d8b5ffdaedb85eea1015adf9eed7372531"
+    },
+    {
+      "path": "backend/ouroboros/ChemicalVisualization.py",
+      "bytes": 1599,
+      "sha256": "d75043b42aa006bbee62ca2488622dd840d6f7121b25c858de228ffe5431198c"
+    },
+    {
+      "path": "backend/ouroboros/MolDraw.py",
+      "bytes": 1062,
+      "sha256": "12f7e4184bf69b6531d3fde4b18d3468cce46faa69bb53b9ee6372ded6b3ee88"
+    },
+    {
+      "path": "backend/ouroboros/PharmAnalyzer.py",
+      "bytes": 3353,
+      "sha256": "f1ee3e0611da2ea6da983e08b789a0afbc276ebf28c693381ae275e2c928de39"
+    },
+    {
+      "path": "backend/ouroboros/PharmProfiler.py",
+      "bytes": 9650,
+      "sha256": "7ebe818dc3b5122b44a12a390e69ad45ac738bd12149514b750d69b6520bcc01"
+    },
+    {
+      "path": "backend/ouroboros/PropModeling-frozen.py",
+      "bytes": 4811,
+      "sha256": "1cbd3233fca45a46623f587a96a5f9ab6731fc44b6ce6e36658385ab8d694734"
+    },
+    {
+      "path": "backend/ouroboros/PropModeling.py",
+      "bytes": 5968,
+      "sha256": "5adccc9e27240d656e3e61fd4846b6b351c105ee8d50e7109f4c9fdad37a2c0e"
+    },
+    {
+      "path": "backend/ouroboros/PropPredictor.py",
+      "bytes": 2294,
+      "sha256": "18386083c3f9eb571a96b1c6f937623cdf0887a65e8c0ee9ba9daace4021a583"
+    },
+    {
+      "path": "backend/ouroboros/PropertiesFineTuning.py",
+      "bytes": 7054,
+      "sha256": "beb87b78fe9a346da633b2e3c9f731d47e2e448b92c57836a742676af97e218a"
+    },
+    {
+      "path": "backend/ouroboros/PropertiesProjection.py",
+      "bytes": 7063,
+      "sha256": "1915d10c997132b64bc674ad1823ea31c91cea6ee6ba01c8dbc4bc6c37160535"
+    },
+    {
+      "path": "backend/ouroboros/README.md",
+      "bytes": 400,
+      "sha256": "f7a36e6ba8a48580a0ccd344aa235790935abacbcc7bbd895aa50b3515c0b6a0"
+    },
+    {
+      "path": "backend/ouroboros/VirtualADMET.py",
+      "bytes": 536,
+      "sha256": "f7357a6edd0c18d1910a3ad9b75b1341f26936374e9df22e8166dedce238d9e1"
+    },
+    {
+      "path": "backend/ouroboros/benchmark/VS.py",
+      "bytes": 7715,
+      "sha256": "02a8001f67e255fd8e770f76993ec846f369c1bb74eb7d870ce8bc02e476d1e9"
+    },
+    {
+      "path": "backend/ouroboros/model/GeminiMol.py",
+      "bytes": 14192,
+      "sha256": "38f0c510c3472b9d65b52b7644e11c392127b02112de7647f84da3bf75532260"
+    },
+    {
+      "path": "backend/ouroboros/model/MolecularGenerator.py",
+      "bytes": 18047,
+      "sha256": "054d9560022245851f625ad882aba2b2f1e52e25ee1d779320f06250c4ea7130"
+    },
+    {
+      "path": "backend/ouroboros/model/Ouroboros.py",
+      "bytes": 51702,
+      "sha256": "41c0458545a9d9ba8b6cbbad33af370aa88d5e28da1a6d02c2a58240c70a41c7"
+    },
+    {
+      "path": "backend/ouroboros/model/QSAR.py",
+      "bytes": 23282,
+      "sha256": "e89c92504d2e7eeda8b88bc077ca74ced2f19a1a144d8f970886df03a0cba165"
+    },
+    {
+      "path": "backend/ouroboros/model/device.py",
+      "bytes": 3479,
+      "sha256": "a1fb60b2dda101d83c3716ee5a848b50a7b07e03e37690357af43d71d8085f01"
+    },
+    {
+      "path": "backend/ouroboros/model/modules.py",
+      "bytes": 7499,
+      "sha256": "66de0f18c306a74a7a4981e59cfc01ffc29ba679556d2619fe9e13935e97b835"
+    },
+    {
+      "path": "backend/ouroboros/training/MolGenTraining.py",
+      "bytes": 30903,
+      "sha256": "17238541e97a7736be7ac8bd22e9f816592b771321832912c3df44d98517730a"
+    },
+    {
+      "path": "backend/ouroboros/training/MolPreTraining.py",
+      "bytes": 32409,
+      "sha256": "021621c5c0861ac62dc2da463d41fc7a83e45f29188e0e41cb49198cf3221d78"
+    },
+    {
+      "path": "backend/ouroboros/training/MolPreTraining_M1.py",
+      "bytes": 32207,
+      "sha256": "dee848f4bd769a30594f2977b1c6a31f42833ba68f304598272613bf50c4d919"
+    },
+    {
+      "path": "backend/ouroboros/utils/ChEMBL_Prepare.py",
+      "bytes": 7832,
+      "sha256": "a35fd566cf743707a67734e1e5ad091afdf6f778e06bdaf9ee579f62653bd39e"
+    },
+    {
+      "path": "backend/ouroboros/utils/CustomChemicalSpace.py",
+      "bytes": 4143,
+      "sha256": "326fd233feef6a70b3104837ab13873d77d00ca937cbe906cd21cfdc6b467362"
+    },
+    {
+      "path": "backend/ouroboros/utils/advanced_partition.py",
+      "bytes": 17930,
+      "sha256": "e779888ac5bb8ea2de74c717c716666cff477fc443d866addd2d620e9620288c"
+    },
+    {
+      "path": "backend/ouroboros/utils/batch_partition.py",
+      "bytes": 3124,
+      "sha256": "42e35b7a1c2bb6ef0d383c919053fdf50a021b206edf0af61c25f80e8b5688da"
+    },
+    {
+      "path": "backend/ouroboros/utils/chem.py",
+      "bytes": 6363,
+      "sha256": "9f0006217e5d6b8b048916af8aba27460833530fbfe9ca7299aa2f623273b8a5"
+    },
+    {
+      "path": "backend/ouroboros/utils/cluster.py",
+      "bytes": 7102,
+      "sha256": "5c33ba4d5fc77a16a7d3be45f882693c667db709819d93be0f174f8268d67ca2"
+    },
+    {
+      "path": "backend/ouroboros/utils/cxs2smi.py",
+      "bytes": 546,
+      "sha256": "a9550d11f9baace2d2605fa4255d5e984a201563fab231394cbab0b6e16249ac"
+    },
+    {
+      "path": "backend/ouroboros/utils/extract_dataset.py",
+      "bytes": 854,
+      "sha256": "f3587c77203c03e6d6be71b0061197a020eb4f7a3409b7de7f6c3cd290abcc70"
+    },
+    {
+      "path": "backend/ouroboros/utils/fingerprint.py",
+      "bytes": 8499,
+      "sha256": "255695562c9bcee301430a088110b9754ec61d0db862d083aa6d9b806d6c24a2"
+    },
+    {
+      "path": "backend/ouroboros/utils/metrics.py",
+      "bytes": 7820,
+      "sha256": "255b04fb6840a2accf73743186423554e2d3b93b8c7c058e7a36ca9cc58acdbb"
+    },
+    {
+      "path": "backend/ouroboros/utils/partition.py",
+      "bytes": 11348,
+      "sha256": "f079a491a5b3ee9f12bc68e5a6fe10d32c6eba331337d004ccd370b99edc34f6"
+    },
+    {
+      "path": "backend/ouroboros/utils/pk_datasets.py",
+      "bytes": 2763,
+      "sha256": "84f75e23b906ec54740b6bcefc69670c75616f4a740e6fc902bee14411fa2467"
+    },
+    {
+      "path": "backend/ouroboros/utils/standardize.py",
+      "bytes": 911,
+      "sha256": "97deec2eaebdc27c30ae99c522314c6bce24de324c2ac60c52ee93e0c664e06c"
+    },
+    {
+      "path": "backend/ouroboros_agent/README.md",
+      "bytes": 107,
+      "sha256": "30157b6bfb8b589f12be07cf5cf96f5ac0b27cb0b20f0434259815e3fff11369"
+    },
+    {
+      "path": "backend/ouroboros_agent/__init__.py",
+      "bytes": 3845,
+      "sha256": "0c9d8bdc0d7ec7536c438c5297027c1d64e3dea06db5392c799d084737373e11"
+    },
+    {
+      "path": "backend/ouroboros_agent/__main__.py",
+      "bytes": 124,
+      "sha256": "fecfa6be51e54036e680e8ffd2e57c60bcfefd10ba0e9a1aa920f1457ccc0b5a"
+    },
+    {
+      "path": "backend/ouroboros_agent/agent/__init__.py",
+      "bytes": 903,
+      "sha256": "49328ee3bdbb72d1c1444dfa39741e61746540d67c3f3f8da681757d5ccf4f35"
+    },
+    {
+      "path": "backend/ouroboros_agent/agent/anthropic_agent.py",
+      "bytes": 7075,
+      "sha256": "5c7da82f2e3d02c0566ae6187c4915b2a1268d53a8bd12372b6f78c73691a2bf"
+    },
+    {
+      "path": "backend/ouroboros_agent/agent/openai_agent.py",
+      "bytes": 8509,
+      "sha256": "964fd3ed659b13b7b71ad93476f77a41631e34e93e5c1514e6c12dae1541a4fa"
+    },
+    {
+      "path": "backend/ouroboros_agent/agent/prompts.py",
+      "bytes": 16048,
+      "sha256": "25a6d32b754dd74280871f1a281aae965c045f013fefd8c01dceff19287cd5f3"
+    },
+    {
+      "path": "backend/ouroboros_agent/agent/react_agent.py",
+      "bytes": 49665,
+      "sha256": "4b128fc9b722f156e1835478cbef3db454dd6f8d24f1a646a761feb2532e9e19"
+    },
+    {
+      "path": "backend/ouroboros_agent/agent/skills.py",
+      "bytes": 9899,
+      "sha256": "517fb0e3d48c8be04ab661c07d30cd1deba07df4685781afda1db1dd0ff2e4bd"
+    },
+    {
+      "path": "backend/ouroboros_agent/api/__init__.py",
+      "bytes": 150,
+      "sha256": "01b9d4abbb10c02d2772b8ce1e2b8ee5a404dc2b9cc7eb2fdb130323967f7940"
+    },
+    {
+      "path": "backend/ouroboros_agent/api/main.py",
+      "bytes": 19222,
+      "sha256": "cfc62d29fb9c28eff8274120ac2be907fdaaebdf9b657a04687def1096f7fd6d"
+    },
+    {
+      "path": "backend/ouroboros_agent/api/routes/__init__.py",
+      "bytes": 2390,
+      "sha256": "2b96dd7d72f3a789ef710445be3f36e557b5624546fcefd0220653dd329fba34"
+    },
+    {
+      "path": "backend/ouroboros_agent/api/routes/admin.py",
+      "bytes": 7258,
+      "sha256": "16b3e343b8d1d1bc8ba840190cdd65d31af53766b2d88c40eb586df261f04905"
+    },
+    {
+      "path": "backend/ouroboros_agent/api/routes/affinity.py",
+      "bytes": 10594,
+      "sha256": "7a3829a527e0275f4da25fa26ea733d005927790abed361dd2ada80cdc5bda24"
+    },
+    {
+      "path": "backend/ouroboros_agent/api/routes/agent.py",
+      "bytes": 37377,
+      "sha256": "1e13bc77baf7ba8496abc8d2645dc1364d025b9ed8b2791d15812760a79dce64"
+    },
+    {
+      "path": "backend/ouroboros_agent/api/routes/auth.py",
+      "bytes": 9340,
+      "sha256": "c26407ad3135c6392196df1b7ebf4b213a8b2c14b25dbb814d674c0c89e8e179"
+    },
+    {
+      "path": "backend/ouroboros_agent/api/routes/campaigns.py",
+      "bytes": 14094,
+      "sha256": "a02ec5b992878479976ee6e8e395a5452fb50190debca9908b74b73296142186"
+    },
+    {
+      "path": "backend/ouroboros_agent/api/routes/docking.py",
+      "bytes": 26348,
+      "sha256": "78cb604d944fe83618929a8a36ecbff956aa4fbbd4023161a267d17f1c30311d"
+    },
+    {
+      "path": "backend/ouroboros_agent/api/routes/email.py",
+      "bytes": 15142,
+      "sha256": "ee8d30053f638da9980fb2895f53c260f67acddefbf03e3529d00b71ed18e299"
+    },
+    {
+      "path": "backend/ouroboros_agent/api/routes/generation.py",
+      "bytes": 41059,
+      "sha256": "884bc117f0434cb18831dfc38774b89639f696ee7b412a59b8b86bf7f6f6ca08"
+    },
+    {
+      "path": "backend/ouroboros_agent/api/routes/jobs.py",
+      "bytes": 8941,
+      "sha256": "2db90a2089a76464f0e885e9c88b19072cc6132dfd77ec4b7aa23ffe4985bc68"
+    },
+    {
+      "path": "backend/ouroboros_agent/api/routes/modeling.py",
+      "bytes": 35772,
+      "sha256": "af4372d48ff9b85ea94390a21aa975467148dd8af6f98b4dab24bc398512ff97"
+    },
+    {
+      "path": "backend/ouroboros_agent/api/routes/progress.py",
+      "bytes": 3645,
+      "sha256": "82c2d583c7faf2ff42a7e672c842c35789936a37a6f86ddcda0720ffa2436c1c"
+    },
+    {
+      "path": "backend/ouroboros_agent/api/routes/research.py",
+      "bytes": 10239,
+      "sha256": "9464920cab42e445cbcbc3fe2f2d6b049d2c5ab36079307f2687437c434ecb7f"
+    },
+    {
+      "path": "backend/ouroboros_agent/api/routes/results.py",
+      "bytes": 3696,
+      "sha256": "340ffdcc101021182ea6cf5f3509913b5d48c6e04b458e1bef976beca3dcd568"
+    },
+    {
+      "path": "backend/ouroboros_agent/api/routes/screening.py",
+      "bytes": 63926,
+      "sha256": "287a1ca12a9ad0c164a610a56fabbb79857cb25bbc24f2442cce6a6ff870ef78"
+    },
+    {
+      "path": "backend/ouroboros_agent/api/routes/structures.py",
+      "bytes": 2661,
+      "sha256": "fddc1f7d7a318dd2d14a76d8170fa7729683adc83075f159d73cabf14abde51a"
+    },
+    {
+      "path": "backend/ouroboros_agent/api/routes/utils.py",
+      "bytes": 11153,
+      "sha256": "e6ecf726e6f1a998c62525bc42c30082b7551fcab60094c594a31ec5abd9b25f"
+    },
+    {
+      "path": "backend/ouroboros_agent/api/schemas.py",
+      "bytes": 26020,
+      "sha256": "1b448bb2c7fefc9a79788b1ad8e8932ac8f05f5109ff3cc6fd2a192264be5b7f"
+    },
+    {
+      "path": "backend/ouroboros_agent/cli.py",
+      "bytes": 20951,
+      "sha256": "9437138d5e5e196e8b1a01ff09542dde4745eb9a02405e5848bec6a5090111b3"
+    },
+    {
+      "path": "backend/ouroboros_agent/config.py",
+      "bytes": 2728,
+      "sha256": "e330f023812487a9df6591003996c227bab0aa42ba2cbd235dcc2746184f0a41"
+    },
+    {
+      "path": "backend/ouroboros_agent/core/__init__.py",
+      "bytes": 1519,
+      "sha256": "0fcf61c3b9a074a1f2bffbe0f032d29bedd6f0021d601e6b8ef4d34c58444094"
+    },
+    {
+      "path": "backend/ouroboros_agent/core/attachment_storage.py",
+      "bytes": 9409,
+      "sha256": "c82dfa998f79126f3d38156eae2de3c048edf2133f8348b3081c656b580d533c"
+    },
+    {
+      "path": "backend/ouroboros_agent/core/audit.py",
+      "bytes": 2697,
+      "sha256": "e833ea02ee6747cfe4de4b8acd0ccd4e5e9fd63e8f2eba94dba72616ad527e02"
+    },
+    {
+      "path": "backend/ouroboros_agent/core/auth.py",
+      "bytes": 11993,
+      "sha256": "6081da9a426a5e2aacc45d6a2e8edbc4e116beb5d1f01e96ed2a0ea5b130dd0a"
+    },
+    {
+      "path": "backend/ouroboros_agent/core/auth_storage.py",
+      "bytes": 20435,
+      "sha256": "e785e8b891cedd81df68adfbb6ea0539decbc73ace7522c8b604c156ac156aa5"
+    },
+    {
+      "path": "backend/ouroboros_agent/core/boltz_affinity.py",
+      "bytes": 19218,
+      "sha256": "22a7b1d5175a2548b79e2b7718e3227a61f452995184b7d46894224c9a21a569"
+    },
+    {
+      "path": "backend/ouroboros_agent/core/campaign_engine.py",
+      "bytes": 40780,
+      "sha256": "6d8696b0fb3dc7c8605113582f2dc90e4304d57ad9aad5f8849a12ccc7d3a554"
+    },
+    {
+      "path": "backend/ouroboros_agent/core/campaign_store.py",
+      "bytes": 21040,
+      "sha256": "a7d22137c23bec8221a044c40612a32d1c3c05bb2349e3b6087d79eeac430113"
+    },
+    {
+      "path": "backend/ouroboros_agent/core/conversation_store.py",
+      "bytes": 7124,
+      "sha256": "e9f19da6fc6dd189ed12ed61c79f075278d72b5d78045a831f4b6593d83e5e31"
+    },
+    {
+      "path": "backend/ouroboros_agent/core/data_processing.py",
+      "bytes": 15974,
+      "sha256": "faf5cac0e0b75c9f363c2487b69bad028309843851221fcdd6373311deed2dcc"
+    },
+    {
+      "path": "backend/ouroboros_agent/core/database_search.py",
+      "bytes": 18771,
+      "sha256": "e3282e37527078c6ad61ce937ea33a3eddb84a598a0ee8a16c78717d4abb7b7e"
+    },
+    {
+      "path": "backend/ouroboros_agent/core/docking.py",
+      "bytes": 28254,
+      "sha256": "20f5f6aa2c35bba3591031512992e55257b8e54f7d66df61dae56650826410b9"
+    },
+    {
+      "path": "backend/ouroboros_agent/core/email_service.py",
+      "bytes": 22170,
+      "sha256": "707ce558921833d64f698b6b980d435a10363018e4832821828d18818ce02f1e"
+    },
+    {
+      "path": "backend/ouroboros_agent/core/feature_cache.py",
+      "bytes": 16751,
+      "sha256": "e6fe5dfdecf21c6a1a64d9c3fb98464f0a0e2aa8d9f87fc490f0101aae9d9dc2"
+    },
+    {
+      "path": "backend/ouroboros_agent/core/filesystem.py",
+      "bytes": 3472,
+      "sha256": "bd1e65f39591efb387311331c32ea2a424cccf156f85899bfc12b3db5f0dbcdd"
+    },
+    {
+      "path": "backend/ouroboros_agent/core/generation.py",
+      "bytes": 19750,
+      "sha256": "d202938239ecb4f371640dcfad365bd3ff166e82211ccd08e0767d708941d6da"
+    },
+    {
+      "path": "backend/ouroboros_agent/core/gpu_utils.py",
+      "bytes": 6858,
+      "sha256": "efcdbbc14982b975d602b1882009cafb5b8a827c559f3514433d4321b83aeff2"
+    },
+    {
+      "path": "backend/ouroboros_agent/core/job_manager.py",
+      "bytes": 25850,
+      "sha256": "6ced76fd41a0afa150fc59010babe6f54693c79de25bfc76ac1852c07c1e2688"
+    },
+    {
+      "path": "backend/ouroboros_agent/core/literature.py",
+      "bytes": 12886,
+      "sha256": "a31c084bd3265e2a60e97024e33757a7ac4f28b0f5e1439779a2a2cc78f23501"
+    },
+    {
+      "path": "backend/ouroboros_agent/core/modeling.py",
+      "bytes": 12440,
+      "sha256": "7d4e1439959e68f43f00833a094b16424a6ba9b87108826c29fe9c820e0d7d9c"
+    },
+    {
+      "path": "backend/ouroboros_agent/core/process_registry.py",
+      "bytes": 2444,
+      "sha256": "7de6fc7f9ce366fc1f133abe4e7735491b5082ef7b5310ec7d97b4a95ed31443"
+    },
+    {
+      "path": "backend/ouroboros_agent/core/progress.py",
+      "bytes": 8690,
+      "sha256": "cdc54f2c78b61e8ce34dde33a1d06010c113d1fa42a011cdef447d8dc7b4812c"
+    },
+    {
+      "path": "backend/ouroboros_agent/core/provenance.py",
+      "bytes": 2296,
+      "sha256": "3311def4144b279f459b3cc4bfe135e014297646f733d06e07abbba2cead63e6"
+    },
+    {
+      "path": "backend/ouroboros_agent/core/qsar_tasks.py",
+      "bytes": 14557,
+      "sha256": "dc05f45951010af3f2f7d7a81561cbceafae879517813a10c5531f50508647f3"
+    },
+    {
+      "path": "backend/ouroboros_agent/core/queued_tasks.py",
+      "bytes": 1764,
+      "sha256": "16d86efd8211579520854724372ed9d55e1bc308f60008053f68f8d7284a6375"
+    },
+    {
+      "path": "backend/ouroboros_agent/core/rate_limit.py",
+      "bytes": 1613,
+      "sha256": "d4c6dbe7ae4bd401a774abe34c46cb72d8e1e3ab1b7ba032aedeaa533ed5af2e"
+    },
+    {
+      "path": "backend/ouroboros_agent/core/report.py",
+      "bytes": 16106,
+      "sha256": "0df5b3c5ce1371bf6cac921e26c9e253cbe916674a70ed181b042a3a3e59b78f"
+    },
+    {
+      "path": "backend/ouroboros_agent/core/research_providers.py",
+      "bytes": 25946,
+      "sha256": "ff28aa488f4b2581c8cf98fa7169007b356c0aefefaf609fa14b0a22a1d6e7aa"
+    },
+    {
+      "path": "backend/ouroboros_agent/core/result_storage.py",
+      "bytes": 11760,
+      "sha256": "cfd2535aa9e9c4637c30156e00c5f7a2654738a8276f23dc59c0ff82c532ab09"
+    },
+    {
+      "path": "backend/ouroboros_agent/core/screening.py",
+      "bytes": 26767,
+      "sha256": "9e7ead1a7c3f58677b8c2e1f04caffdce4213fb4f6337ef7038d86811383871e"
+    },
+    {
+      "path": "backend/ouroboros_agent/core/task_executor.py",
+      "bytes": 7467,
+      "sha256": "7edea7495093c9728f53e221679c253088a4e32511205d727e3f66b66e0dbf4b"
+    },
+    {
+      "path": "backend/ouroboros_agent/core/task_queue.py",
+      "bytes": 10577,
+      "sha256": "5c8588db3c30fa8301ec5766914053f3f9b980e20bc2fc173f25c182531ff140"
+    },
+    {
+      "path": "backend/ouroboros_agent/core/tool_router.py",
+      "bytes": 2085,
+      "sha256": "15d23b8776c56d6222e0ce15d2d114d1f5231d50ddb701b9cbc0438824abc909"
+    },
+    {
+      "path": "backend/ouroboros_agent/core/tooling.py",
+      "bytes": 6124,
+      "sha256": "723b89b4e5a9725600f5ebccdff9c7f43e9b28b079f95a75961e4801aecb01c7"
+    },
+    {
+      "path": "backend/ouroboros_agent/core/user_models.py",
+      "bytes": 5086,
+      "sha256": "c612fcd83e4aee0877d6bea0005caf2820a53d3633e4adc810c2ac1aa90dd9f7"
+    },
+    {
+      "path": "backend/ouroboros_agent/core/utils.py",
+      "bytes": 15517,
+      "sha256": "6766ee854e2e25f6df4ae0283e18482549ee12b5e430f519ca2cc467c62c7745"
+    },
+    {
+      "path": "backend/ouroboros_agent/examples/__init__.py",
+      "bytes": 158,
+      "sha256": "09fbc3a0071265c13fdcea49257c1fa265fd93883cb759200ebc6b3b5ec02eb7"
+    },
+    {
+      "path": "backend/ouroboros_agent/examples/api_client_example.py",
+      "bytes": 7322,
+      "sha256": "174d33e29bf8ae96da129e29bfd3540235dec6c51941b6b4c11f71a4ac73df94"
+    },
+    {
+      "path": "backend/ouroboros_agent/examples/demo_notebook.ipynb",
+      "bytes": 10849,
+      "sha256": "2592cb70e5678b3de19a5642bad8330077f10cb9ef11835460894ccd8161882b"
+    },
+    {
+      "path": "backend/ouroboros_agent/examples/langchain_example.py",
+      "bytes": 5258,
+      "sha256": "f57f55c612f42bc447a0ef700fa79920b7f419d99ee6ef694d794c5321b9187a"
+    },
+    {
+      "path": "backend/ouroboros_agent/examples/openai_example.py",
+      "bytes": 5152,
+      "sha256": "a656aad0b2b53311d23d642c352b197d0ff68cf6639bdffd5dcb5bf39a7d1005"
+    },
+    {
+      "path": "backend/ouroboros_agent/mcp/__init__.py",
+      "bytes": 410,
+      "sha256": "07c6fd37d472ac12106abb2713c26ef2c52bceddefd97e7d8b4a8d4abc71b3e7"
+    },
+    {
+      "path": "backend/ouroboros_agent/mcp/claude_desktop_config.json",
+      "bytes": 241,
+      "sha256": "a2173b50bb52d88ba02c30ddc7879cd380696a946a7733157598657f6835fa1a"
+    },
+    {
+      "path": "backend/ouroboros_agent/mcp/server.py",
+      "bytes": 17710,
+      "sha256": "421f8df21ee233662fada5f0b8f9a680c0f1472cc3d875689d2917ba954abf44"
+    },
+    {
+      "path": "backend/ouroboros_agent/setup.py",
+      "bytes": 1524,
+      "sha256": "63a60bdeca86fc14ed6b265fa33563bbc7e97a1e4bb3d28d22464483fe9af6b1"
+    },
+    {
+      "path": "backend/ouroboros_agent/tests/__init__.py",
+      "bytes": 46,
+      "sha256": "eed5f56b72b6600e3bb8beeaa8948f04df980b1a0238e14ea621fc9a8e12eeab"
+    },
+    {
+      "path": "backend/ouroboros_agent/tests/test_agent_safety.py",
+      "bytes": 11374,
+      "sha256": "5afdc183046b964665b15a81d64c5505ac5fa1beb3d70e5db5c208a7a8669eb5"
+    },
+    {
+      "path": "backend/ouroboros_agent/tests/test_benchmark_governance.py",
+      "bytes": 7676,
+      "sha256": "53d18d0571f10917f8b79efdd0a54712ae4e25099674ed754f36e17d2472bf2c"
+    },
+    {
+      "path": "backend/ouroboros_agent/tests/test_core.py",
+      "bytes": 6183,
+      "sha256": "1bcfeb9d626352caab3fa7d7fbf38a54b00cf2f8bc6836418b4434fd574db6ed"
+    },
+    {
+      "path": "backend/ouroboros_agent/tests/test_evaluation_v3.py",
+      "bytes": 23673,
+      "sha256": "46e404b1cccf427f1e30df3444b8d455a66606c0fb8bb9c9243e9dfbe72fca2c"
+    },
+    {
+      "path": "backend/ouroboros_agent/tests/test_local_setup.py",
+      "bytes": 3086,
+      "sha256": "2c8522d54f4829c8e9f0f6744c7ae1e2b0a8a7bbbf0592a001a4bcb93a38ccfe"
+    },
+    {
+      "path": "backend/ouroboros_agent/tests/test_new_features.py",
+      "bytes": 6583,
+      "sha256": "6fbd25a56380d1cdb197da0ad1753f3df8351ec99aa4fbb82293714db9d1a2b5"
+    },
+    {
+      "path": "backend/ouroboros_agent/tests/test_platform_foundations.py",
+      "bytes": 21305,
+      "sha256": "1b7171710ebb9a26d704f884a9ba2f6edac2d88481d832e2098758ca4e5702c6"
+    },
+    {
+      "path": "backend/ouroboros_agent/tests/test_research_workflows.py",
+      "bytes": 6855,
+      "sha256": "e247733bd35dfbf92fa85a411bfedb75d7b5b99c709bf399be770c576d995e7e"
+    },
+    {
+      "path": "backend/ouroboros_agent/tools/__init__.py",
+      "bytes": 1828,
+      "sha256": "5b9d966ce3e533ae6dcea3bcc267d4a3a480074df9879787a6a832f8b4302e2f"
+    },
+    {
+      "path": "backend/ouroboros_agent/tools/activity_qsar.py",
+      "bytes": 6500,
+      "sha256": "3173eb4c2d82222c09c1127a2314f5bf6d0e8cf7e848078f1df2a78c61d18bf7"
+    },
+    {
+      "path": "backend/ouroboros_agent/tools/executor.py",
+      "bytes": 35481,
+      "sha256": "50014e9215ec9afe95243e4e4e9784145e3f9267bbf9265840b5b7a49734d739"
+    },
+    {
+      "path": "backend/ouroboros_agent/tools/langchain_tools.py",
+      "bytes": 16357,
+      "sha256": "c90db780e5a058ee85d17673f7c326ccae36447b8f776e21845266869baf8708"
+    },
+    {
+      "path": "backend/ouroboros_agent/tools/model_cache.py",
+      "bytes": 9797,
+      "sha256": "b2d4f49435f9d9826de197a90d994a271eb74d78e07ebb87113ee89c46de33c7"
+    },
+    {
+      "path": "backend/ouroboros_agent/tools/openai_tools.py",
+      "bytes": 34952,
+      "sha256": "4d57a1a082db7fc0adf88a0b287958f55cb14b4ac7b510db2e945bae83dc48a9"
+    },
+    {
+      "path": "backend/ouroboros_agent/tools/registry.py",
+      "bytes": 3471,
+      "sha256": "2a475e185601e993d1c895d5aacb9ce653099035b1ae0d03151a7c1789a051f2"
+    },
+    {
+      "path": "backend/ouroboros_agent/tools/scientific_tools.py",
+      "bytes": 20502,
+      "sha256": "f6456a51034abb72fd6492b135eca20fd19efd2156962c851a8cbba54df8ba53"
+    },
+    {
+      "path": "backend/ouroboros_agent/tools/tooling.py",
+      "bytes": 618,
+      "sha256": "a3aa1d5313205c09c75fc7267a688e113c46795f326d88782813baf0b76b0a2d"
+    },
+    {
+      "path": "backend/ouroboros_agent/web/__init__.py",
+      "bytes": 155,
+      "sha256": "3eb11c4fb419601efc8a8afe0fe154f5f354b3e65d2d5e8774502a0f6542b96a"
+    },
+    {
+      "path": "backend/ouroboros_agent/web/app.py",
+      "bytes": 18167,
+      "sha256": "ea88f856a44e71b3429a91624ade60d6d2899189103abbd0bca6f749d0bcbcc6"
+    },
+    {
+      "path": "backend/ouroboros_agent/worker.py",
+      "bytes": 1000,
+      "sha256": "727b498f8036c0e309a7ef8de5686e58c63b46a4190da17dcaf3911488d64a2d"
+    },
+    {
+      "path": "backend/pytest.ini",
+      "bytes": 89,
+      "sha256": "fb75f55cf7878858e47fc715789d619933f0ee28db61784ccffc8d0867e62604"
+    },
+    {
+      "path": "backend/run_agent.py",
+      "bytes": 12605,
+      "sha256": "77a7587c01fd3de4c318b01a3bbdac426c37bc4501bbf8d44a91168d5010562f"
+    },
+    {
+      "path": "backend/run_api.py",
+      "bytes": 1259,
+      "sha256": "9f3399b3945ddaec7b7e2ba1fd2af3b4d37ee67c7a6ef6d9eafb8783bf6459cd"
+    },
+    {
+      "path": "backend/run_web.py",
+      "bytes": 1167,
+      "sha256": "22e4cfccc4b2d7472cd2ac820287b38d7fdb862bfcba7ccfe6cc6158fff85c95"
+    },
+    {
+      "path": "backend/scripts/validate_evaluation.py",
+      "bytes": 42319,
+      "sha256": "cec5aad3f145307b95a02f33ee06bb0388f33604a3c21469b7726750462af746"
+    },
+    {
+      "path": "backend/setup.py",
+      "bytes": 781,
+      "sha256": "3a24b0dc812383349bd01e5b724cd467ec782939eca0623e71c0c370921c176f"
+    },
+    {
+      "path": "cache/boltz/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "cache/molecular_features/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "config/.env.example",
+      "bytes": 958,
+      "sha256": "b79941c25da24b8a6295fc891dee8f6b79bd5709ccce7a980b916fb99c93f479"
+    },
+    {
+      "path": "config/layout.json",
+      "bytes": 540,
+      "sha256": "422bcf06ef7d3ffce3a54492c8eae144875e2226b3466f7646abd0ae211c35b8"
+    },
+    {
+      "path": "data/attachments/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/database/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/datasets/compound_library/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/evaluation/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/user_models/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/user_qsar/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "deploy/README.md",
+      "bytes": 300,
+      "sha256": "51fa01a2e69615a9bceba31fbc2b7297bc788b4842d8f5016582bdeb1cfe526e"
+    },
+    {
+      "path": "deploy/drugminer-api.service.example",
+      "bytes": 447,
+      "sha256": "9a78ffdd085d1290800a53d7c585be59cce8c4ec57e8d91757757bffd4fcf9a2"
+    },
+    {
+      "path": "deploy/nginx-drugminer.conf.example",
+      "bytes": 615,
+      "sha256": "2d8b4d86b6e851045ccbd39a6a2ec5296842257f43f804c60133a675b12d1b44"
+    },
+    {
+      "path": "docs/DEPLOYMENT.md",
+      "bytes": 951,
+      "sha256": "8f52b94ee4ba843a02dad11e065ecb453acb45db0312bfaa314d4b39b122697f"
+    },
+    {
+      "path": "docs/INSTALL.md",
+      "bytes": 1595,
+      "sha256": "49cd2418e9f977f8e38a40d347ec4c3e0b6ba7bf7c7bc2b2684e1a0030dba553"
+    },
+    {
+      "path": "docs/RESOURCES.md",
+      "bytes": 5421,
+      "sha256": "a8dc5f79404a89b80e255e2842db4e8ef5b8b66cbd5f24d983cd7b07eaac3a99"
+    },
+    {
+      "path": "docs/assets/drugminer-logo.png",
+      "bytes": 150616,
+      "sha256": "1a06bd3a4c0d14f2e1d9ce1260ebc8c1b9655eb17741c90b3ccb4f145b63413a"
+    },
+    {
+      "path": "drugminer",
+      "bytes": 4479,
+      "sha256": "fdcd67b7703af4b5befc77fcd867c88026ce406ccb2a74375502019bf9b64ea0"
+    },
+    {
+      "path": "environments/README.md",
+      "bytes": 557,
+      "sha256": "2475207e70a60cf3a646c83b5951f336950d90e4eabf5985596ea7cf16700c1c"
+    },
+    {
+      "path": "environments/requirements/agent.txt",
+      "bytes": 315,
+      "sha256": "319f3a68f5b143363bae2e1dd0495756d17fd3038b6d032a3ffc77d4f66b2599"
+    },
+    {
+      "path": "environments/requirements/dev.txt",
+      "bytes": 64,
+      "sha256": "a24b747cdc62b20be0ddfca530ac6dff541687986aef12fc04c92ba7e1726931"
+    },
+    {
+      "path": "environments/requirements/evaluation-data.txt",
+      "bytes": 185,
+      "sha256": "4294a5379734495ca5681c00ef49ef55ceb77900a60323489240eed7f7dbca6b"
+    },
+    {
+      "path": "environments/requirements/evaluation.txt",
+      "bytes": 168,
+      "sha256": "1eb7e8c24f75f204dacf5b131ebd2103b266c85372048d3782b50a68cc1ea3c1"
+    },
+    {
+      "path": "environments/requirements/queue.txt",
+      "bytes": 91,
+      "sha256": "28217c67eebfae69d87352f684f62013d3a4476060cd550549a3c1cbd3e01586"
+    },
+    {
+      "path": "environments/requirements/scientific-cu121.txt",
+      "bytes": 448,
+      "sha256": "345da991f25ca6fba175e9bc55c26b22d99ca3c40c7708c5ae3bfd75d2c448b5"
+    },
+    {
+      "path": "environments/specs/boltz2.example.yml",
+      "bytes": 229,
+      "sha256": "896d6fc1a93276a92bed4895852b719e72165fc46f60e51b808998cb4a7e51b6"
+    },
+    {
+      "path": "environments/specs/drugminer-py39.yml",
+      "bytes": 270,
+      "sha256": "4e11647d7f9e9a2cf5949c362ee11a94e896e3d90954bd176552afe437f3d463"
+    },
+    {
+      "path": "environments/specs/xdock.yml",
+      "bytes": 339,
+      "sha256": "5bc76a722a2b1f5294296594caaa977ee0c1ad5ad6951614d703fba7795b0a5d"
+    },
+    {
+      "path": "examples/README.md",
+      "bytes": 321,
+      "sha256": "db2095f3b51e94eb3310ab66ce49742deb198085346537258d9658cf87a47437"
+    },
+    {
+      "path": "examples/compounds.csv",
+      "bytes": 106,
+      "sha256": "632ce09c800b3aeba2abab87b4251e74c48ed34ea927d5d63a2c4010a2c05f9d"
+    },
+    {
+      "path": "external/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "external/README.md",
+      "bytes": 513,
+      "sha256": "ad8c7e3139d07c1d909a1d5b3615894e448d1a3798f7d3c693aef3e790ba88e7"
+    },
+    {
+      "path": "frontend/README.md",
+      "bytes": 685,
+      "sha256": "8c38a7205660caeb4fd52d38c64b1188d614f264aaa42a2ce2831abae939ac54"
+    },
+    {
+      "path": "frontend/index.html",
+      "bytes": 849,
+      "sha256": "c68e0a381f76c5a761f46b2d06c211e1dde4ebe6bb0f6bac6a2caa32bee5b83e"
+    },
+    {
+      "path": "frontend/package-lock.json",
+      "bytes": 364963,
+      "sha256": "ab242526fed796abf0a0de0ba6a4a3c9a40389cca1b1c7abd9aad7b1406dace6"
+    },
+    {
+      "path": "frontend/package.json",
+      "bytes": 1116,
+      "sha256": "2d093f2a862b19d17172d7f200bfa478d59509ff863d79b96f08dee3acd4a9da"
+    },
+    {
+      "path": "frontend/postcss.config.js",
+      "bytes": 86,
+      "sha256": "374f669f08b18e67d0a7264fa45b71228017e604fe7f6db8a5c1bd5ba27e5c98"
+    },
+    {
+      "path": "frontend/public/drug_miner.png",
+      "bytes": 81725,
+      "sha256": "4aa3e71eb2b647a5c8b040713c0f34c171faa9c02a6e0d528cb84fb96d004ae0"
+    },
+    {
+      "path": "frontend/public/favicon.svg",
+      "bytes": 255941,
+      "sha256": "db28ead77c8a1e17208e24119d6e142e0a811d0dfd4e1014baae9d17c330b101"
+    },
+    {
+      "path": "frontend/public/images/ouroboros.jpg",
+      "bytes": 846396,
+      "sha256": "854b4a3d6bdaa6dd08d9b7dcb0d506f7a7f0f37bf34a9faaec6f81615f69236a"
+    },
+    {
+      "path": "frontend/public/images/ouroboros.png",
+      "bytes": 1291792,
+      "sha256": "380ff831cf9898b8f890156b6297487243269bf9dc936d621eba48d835e0dc3b"
+    },
+    {
+      "path": "frontend/src/App.jsx",
+      "bytes": 4472,
+      "sha256": "538f43a5e0612ea32eabf88c524f003cb7b14b13e8025f1f7ab9343a03baeade"
+    },
+    {
+      "path": "frontend/src/components/Footer.jsx",
+      "bytes": 3942,
+      "sha256": "ebab34dda40661cb8cd2b8b1cd4baf35d88fe00916091eb630d38e033125fd13"
+    },
+    {
+      "path": "frontend/src/components/LanguageSwitcher.jsx",
+      "bytes": 2133,
+      "sha256": "2b0cbe1f1943a76e6bb7afb9c3a3eb0e57274fd154c36454016a7d99668090b9"
+    },
+    {
+      "path": "frontend/src/components/Layout.jsx",
+      "bytes": 329,
+      "sha256": "130976199e3f508521b57092eb9d08145093417658c18f940440847afb25e764"
+    },
+    {
+      "path": "frontend/src/components/MolStarViewer.jsx",
+      "bytes": 10769,
+      "sha256": "c20d3c02c6dd5eca0c3a435883718de1d83db97f662f2761dd4b31ab2316ae84"
+    },
+    {
+      "path": "frontend/src/components/MoleculeDrawer.jsx",
+      "bytes": 11674,
+      "sha256": "2ead563f2215d35b978d25dd1fa503b99de625faf41f87a6319e86cb6af2d359"
+    },
+    {
+      "path": "frontend/src/components/Navbar.jsx",
+      "bytes": 15726,
+      "sha256": "cc1d40fac44db7bd662ba61e44eea91ab9cde0fe6cd46818323c041d358014c5"
+    },
+    {
+      "path": "frontend/src/components/ProgressIndicator.jsx",
+      "bytes": 11364,
+      "sha256": "fa56f33e76eb745cddbda2366c589995ac8253ed6c94b2d292246faba5d0a343"
+    },
+    {
+      "path": "frontend/src/components/ProtectedRoute.jsx",
+      "bytes": 494,
+      "sha256": "240ba88d4913f0efb87e85f576042ac69c9bd2f8a6d7901d1eef01f286ba7a55"
+    },
+    {
+      "path": "frontend/src/components/UserGuide.jsx",
+      "bytes": 17418,
+      "sha256": "e328a6583a5eab4c895594540bb6c558ca3356004d639156c1bf4e2ed18d62ca"
+    },
+    {
+      "path": "frontend/src/context/AuthContext.jsx",
+      "bytes": 1979,
+      "sha256": "6c4efe8a08273e6aa04b6abb465808314aee38313f8fb940a43113ff71f68bfa"
+    },
+    {
+      "path": "frontend/src/hooks/useToolState.js",
+      "bytes": 3127,
+      "sha256": "a7f6728eb2d1c6e5a3a4c208821b615854cd7b4e41736ddf189f4b40e7477f49"
+    },
+    {
+      "path": "frontend/src/i18n.js",
+      "bytes": 1015,
+      "sha256": "1301af6ef252c6101a81bad0e73a1150faed9b9de8a066b7bbbab35602af59b5"
+    },
+    {
+      "path": "frontend/src/index.css",
+      "bytes": 4314,
+      "sha256": "f24d5c2777faca1da4931b7bfd2ec78545fcf253ee3ed541973dc7e4771b2291"
+    },
+    {
+      "path": "frontend/src/lib/api.js",
+      "bytes": 12530,
+      "sha256": "913fa0359ec038fcb4584dcf525cb7af817ece3de2836694f761097bfda024f2"
+    },
+    {
+      "path": "frontend/src/lib/storageKeys.js",
+      "bytes": 373,
+      "sha256": "ff11b93e7df9e0f13e1357d40487550dfc11db0e3672cf17430ac7a9a422995d"
+    },
+    {
+      "path": "frontend/src/lib/toolCatalog.js",
+      "bytes": 7364,
+      "sha256": "77cf6f9244fe2f18ade37d249ded40dc038a371e6c403e2865be221165085390"
+    },
+    {
+      "path": "frontend/src/lib/utils.js",
+      "bytes": 508,
+      "sha256": "aa5138a332122c525ad38becffeb5cb0a0e3dbedb0bec56d13069546ca77e299"
+    },
+    {
+      "path": "frontend/src/locales/en.json",
+      "bytes": 38724,
+      "sha256": "048bf2a806a669201c17b0544d6d05ed06caf299e19b0f73763878df155ef4dd"
+    },
+    {
+      "path": "frontend/src/locales/zh.json",
+      "bytes": 35362,
+      "sha256": "4d5ae8909f3b878c49246e78c3b6bc8246318d1fa834ed5c4915acad0a635b04"
+    },
+    {
+      "path": "frontend/src/main.jsx",
+      "bytes": 456,
+      "sha256": "58b0589001a6817339da2d9730e42b2d572bbe2ccc0378dc3f8ee9bbe9277ada"
+    },
+    {
+      "path": "frontend/src/pages/About.jsx",
+      "bytes": 33798,
+      "sha256": "8cf3c15b3a6dda3dcb909bea14829b39011dd40c41f42f935549b98381e060bd"
+    },
+    {
+      "path": "frontend/src/pages/Admin.jsx",
+      "bytes": 15592,
+      "sha256": "c9a4515345f535e8fba345372c4c020e1cfb069b04ee00174dff30a1bbebe189"
+    },
+    {
+      "path": "frontend/src/pages/Chat.jsx",
+      "bytes": 67302,
+      "sha256": "200364aa520b69951379ce1d3f8670ea74bab9fe3ed5dae09e0d22fe4b5ba167"
+    },
+    {
+      "path": "frontend/src/pages/Contact.jsx",
+      "bytes": 2196,
+      "sha256": "a87d8d50d9968e565c7f5329bc121f8f1c2e851b703e6afb354de715e0f70e16"
+    },
+    {
+      "path": "frontend/src/pages/ForgotPassword.jsx",
+      "bytes": 1940,
+      "sha256": "f0094dffd6965a6f552ba232a59c7fa205557b4a1ac32b079b005fd1c05aeb74"
+    },
+    {
+      "path": "frontend/src/pages/Home.jsx",
+      "bytes": 12071,
+      "sha256": "ae20aeb04b7653388e01fa5176dec0e62ef7fd4be2fcaeeb5f0364fb1dd59141"
+    },
+    {
+      "path": "frontend/src/pages/JobStatus.jsx",
+      "bytes": 27532,
+      "sha256": "8f3612f440b22f55034c3ccacf29f7fac7b41d0c7d8340d5461bb3ae760d641f"
+    },
+    {
+      "path": "frontend/src/pages/Login.jsx",
+      "bytes": 2849,
+      "sha256": "01ad58784d0a4b5bed9f3f26fd8befda47b80ed353f9082b9b0ff30e1b75a91f"
+    },
+    {
+      "path": "frontend/src/pages/Register.jsx",
+      "bytes": 3217,
+      "sha256": "8c4700c5d6773e3faa0270f32738f7424d260a0b3f0f685ffd310f4d009a8f04"
+    },
+    {
+      "path": "frontend/src/pages/ResearchCampaigns.jsx",
+      "bytes": 32018,
+      "sha256": "b2312f788c4bced64f9ecfd45acf808bc2a020da6247ba3d2bf9bfd786cc5733"
+    },
+    {
+      "path": "frontend/src/pages/ResetPassword.jsx",
+      "bytes": 2092,
+      "sha256": "233fb24448e2f82fde2426c239cfc89d78a456388ae52b62e9ab2583d3363610"
+    },
+    {
+      "path": "frontend/src/pages/Tools.jsx",
+      "bytes": 4983,
+      "sha256": "ae38275a9baedddd80a025da1bb33905890ca1853748674810c5575d0874d105"
+    },
+    {
+      "path": "frontend/src/pages/VerifyEmail.jsx",
+      "bytes": 1306,
+      "sha256": "9f743bb8c20a40cc95bfe0de571b5a5b5cc173706fd25b847d5477bcb0510454"
+    },
+    {
+      "path": "frontend/src/pages/tools/LiteratureSearch.jsx",
+      "bytes": 14196,
+      "sha256": "9dcc9877e9af2e47848f7bfdb3e0b9692a2d5ebe9f3a9c442888dbb590c5107c"
+    },
+    {
+      "path": "frontend/src/pages/tools/MolecularDocking.jsx",
+      "bytes": 25086,
+      "sha256": "c588d7cba06fcda24306bb6d4548683702f93749a953a4fe46c7c9d7155914e5"
+    },
+    {
+      "path": "frontend/src/pages/tools/MoleculeEditor.jsx",
+      "bytes": 3146,
+      "sha256": "da5df71f32ec368504f3e079e25722384abb783cc3db4ebe2a3f8e1253929a6b"
+    },
+    {
+      "path": "frontend/src/pages/tools/MoleculeGeneration.jsx",
+      "bytes": 39410,
+      "sha256": "851b787cbfcb4e5217cc7b8a2a95874a8f8a43620f6656304ebd51bead3d5326"
+    },
+    {
+      "path": "frontend/src/pages/tools/MoleculeValidation.jsx",
+      "bytes": 14681,
+      "sha256": "744ce2202b8cf63b5c47ace3465d2bcb4a2ad0b96c2bad268170723ec4bd0e1c"
+    },
+    {
+      "path": "frontend/src/pages/tools/OuroborosSimilarity.jsx",
+      "bytes": 17812,
+      "sha256": "b76e9eaf2d0bad754e58b251ba5eec9aab1d0f4af695b6e0b877c0a4f799bf31"
+    },
+    {
+      "path": "frontend/src/pages/tools/PropertyPrediction.jsx",
+      "bytes": 28640,
+      "sha256": "c7a3db3277222b483daf1f00cfafcabd613a4b48e6f5f42bf021fbaf8e978c4a"
+    },
+    {
+      "path": "frontend/src/pages/tools/QSARModeling.jsx",
+      "bytes": 33298,
+      "sha256": "f73aa20e121bc3d7b581ed85b1c8b05e9469904cae1aa6658832ab5b983effa6"
+    },
+    {
+      "path": "frontend/src/pages/tools/SimilaritySearch.jsx",
+      "bytes": 32148,
+      "sha256": "e02907c205c7714ac19415e9b310ab0e12c4bacdcf2919d9c013ec96970cc6f1"
+    },
+    {
+      "path": "frontend/src/pages/tools/StructureViewer.jsx",
+      "bytes": 8510,
+      "sha256": "124c6f2bb9283ab1921e53ecb42eff91b18e2792c7d43ff71fe5587f0e9a6bd4"
+    },
+    {
+      "path": "frontend/src/pages/tools/VirtualScreening.jsx",
+      "bytes": 45231,
+      "sha256": "3ddda00cc6b7f043413005a32ced442fffc6564b7454ccdefa9f97594c8d73b1"
+    },
+    {
+      "path": "frontend/tailwind.config.js",
+      "bytes": 1691,
+      "sha256": "eb1340f5c6c84a197f1afd0731e3dc9c1a67a95746c33e4b89762610c75ff86b"
+    },
+    {
+      "path": "frontend/tests/campaign-adaptive.spec.js",
+      "bytes": 3782,
+      "sha256": "74d943eedf3879f057bbddbe0531a1b6a9ed5db5b0dd1611c2da2030b7bd203d"
+    },
+    {
+      "path": "frontend/tests/drugminer-visual.spec.js",
+      "bytes": 9665,
+      "sha256": "ccc181028ecd83d71ba66bd32bbc2773868fcf5e73eaf62e5edf04a9e1ce5358"
+    },
+    {
+      "path": "frontend/vite.config.js",
+      "bytes": 1518,
+      "sha256": "0ffbd62fd55b20bfc44f2a88071ed0fdddac58d260810c826895bfdad130c982"
+    },
+    {
+      "path": "licenses/Ouroboros-MIT.txt",
+      "bytes": 1086,
+      "sha256": "35f60e42ab9d08aac6507af358a39ab8d1410915f88641fe54a16049c1221e17"
+    },
+    {
+      "path": "resources/downloads.json",
+      "bytes": 2265,
+      "sha256": "c22230370919587468ae0cb1866ebd383697152d1040f24ee892a3f4e92f7faf"
+    },
+    {
+      "path": "resources/reference-weights.sha256",
+      "bytes": 1028,
+      "sha256": "55bf80229859321692389168a1f74dd16f9062c64751c4d40ade0a99285c420d"
+    },
+    {
+      "path": "runtime/backups/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "runtime/jobs/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "runtime/logs/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "runtime/results/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "runtime/xdock_jobs/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "scripts/check_layout.py",
+      "bytes": 3966,
+      "sha256": "5c07fe4b91f4de366144e12365640c9f56285dcebb3a292a3b01d36a7f87f7b2"
+    },
+    {
+      "path": "scripts/create_admin.py",
+      "bytes": 1179,
+      "sha256": "3f4bcab4cef37120a32af477da23455f176267e8a521a679e2d47edb92b87ab0"
+    },
+    {
+      "path": "scripts/doctor.py",
+      "bytes": 8663,
+      "sha256": "68c90b47277b1c188b1a1d8c3da957d6c4e44c255bc5dfd6a38267a26ee81ebe"
+    },
+    {
+      "path": "scripts/init_local.py",
+      "bytes": 2195,
+      "sha256": "8c81d4ed4b2f1552db21e9d37dfbe06fa36179e3f27cc4a9d3010e9dcdebf1e4"
+    },
+    {
+      "path": "scripts/prepare_boltz.py",
+      "bytes": 1422,
+      "sha256": "1be1b835dd7afe5843f5dae0494e5216b313dd2972f4562ec572d7581d031918"
+    },
+    {
+      "path": "scripts/runtime.py",
+      "bytes": 3034,
+      "sha256": "b670f92a19ef532700191bc3fcf5bafda4eddf697c96e470bd32e799423a826f"
+    },
+    {
+      "path": "scripts/service.py",
+      "bytes": 3688,
+      "sha256": "ffef0cf72cd0e65afc55518ccf2b3c8f41c72e74dca0ba75edb282ccd8f3b0c1"
+    },
+    {
+      "path": "weights/boltz/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "weights/ouroboros/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

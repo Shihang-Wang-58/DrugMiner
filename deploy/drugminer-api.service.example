@@ -1,0 +1,19 @@
+[Unit]
+Description=DrugMiner API
+After=network.target
+
+[Service]
+Type=simple
+User=@SERVICE_USER@
+WorkingDirectory=@DRUGMINER_ROOT@
+Environment=DRUGMINER_PYTHON=@API_PYTHON@
+Environment=BOLTZ2_PYTHON=@BOLTZ2_PYTHON@
+Environment=XDOCK_PYTHON=@XDOCK_PYTHON@
+Environment=DRUGMINER_NODE=@NODE_BINARY@
+ExecStart=@DRUGMINER_ROOT@/drugminer api --host 127.0.0.1 --port 8001
+Restart=on-failure
+RestartSec=5
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

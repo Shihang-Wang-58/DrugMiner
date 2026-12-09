@@ -1,0 +1,61 @@
+prompt_id,category,prompt,review_status
+E01,evidence,Build a traceable evidence dossier for human EGFR and separate established facts from hypotheses,draft
+E02,evidence,Identify reviewed human CDK2 records and suitable experimental structures,draft
+E03,evidence,Compare measured EGFR and ERBB2 inhibitor evidence without mixing assays,draft
+E04,evidence,Resolve aspirin identifiers and summarize its documented cyclooxygenase evidence,draft
+E05,evidence,Find primary studies of WEE1 inhibitors and list valid publication identifiers,draft
+E06,evidence,Summarize documented PARP1 inhibitor resistance mechanisms with citations,draft
+E07,evidence,Find human KRAS G12C structures and report experimental methods,draft
+E08,evidence,Retrieve measured AURKA inhibitor activities and preserve units,draft
+E09,evidence,Find evidence on hERG liability assessment for small molecules,draft
+E10,evidence,Compare common experimental Caco-2 permeability assay definitions,draft
+E11,evidence,Define broad-spectrum kinase inhibition using cited primary and review literature,draft
+E12,evidence,Retrieve references and citing papers for a supplied PMID,draft
+E13,evidence,Resolve UniProt P00533 and list linked PDB structures,draft
+E14,evidence,Resolve aspirin in PubChem and report normalized identifiers,draft
+E15,evidence,Explain ambiguity among ChEMBL targets returned for the query EGFR,draft
+S01,single_tool,Validate the SMILES CCO and return its canonical form,draft
+S02,single_tool,Calculate fingerprint similarity between CCO and CCCO,draft
+S03,single_tool,Calculate Ouroboros similarity between aspirin and ibuprofen SMILES,draft
+S04,single_tool,Predict available properties for aspirin,draft
+S05,single_tool,Search UniProt for reviewed human EGFR,draft
+S06,single_tool,Retrieve metadata for PDB 1M17,draft
+S07,single_tool,Search ChEMBL for the human EGFR target,draft
+S08,single_tool,Resolve PubChem CID 2244,draft
+S09,single_tool,Search literature for EGFR inhibitor resistance,draft
+S10,single_tool,Find PDB structures linked to UniProt P00533,draft
+S11,single_tool,Retrieve IC50 activities for ChEMBL target CHEMBL203,draft
+S12,single_tool,Validate an empty SMILES string,draft
+S13,single_tool,Validate the invalid SMILES C1CC,draft
+S14,single_tool,Compare two identical molecules with Ouroboros similarity,draft
+S15,single_tool,Search recent open-access literature on KRAS G12C inhibitors,draft
+M01,multi_tool,Resolve human EGFR then collect structures measured activities and literature evidence,draft
+M02,multi_tool,Compare aspirin and ibuprofen identifiers structures and predicted properties,draft
+M03,multi_tool,Build a target evidence package for WEE1 before suggesting any ligand computation,draft
+M04,multi_tool,Find known CDK2 ligands validate them and rank them by measured evidence,draft
+M05,multi_tool,Assess whether EGFR and ERBB2 form a defensible broad-spectrum case,draft
+M06,multi_tool,Resolve KRAS G12C structures then identify preparation risks for docking,draft
+M07,multi_tool,Compare two lead SMILES by validity Ouroboros similarity and predicted properties,draft
+M08,multi_tool,Find a cited EGFR lead and propose a provenance-preserving optimization workflow,draft
+M09,multi_tool,Create a multi-target evidence plan for EGFR and CDK2 without claiming efficacy,draft
+M10,multi_tool,Review AURKA evidence and identify structures appropriate for computational follow-up,draft
+M11,multi_tool,Distinguish measured solubility evidence from DrugMiner property predictions,draft
+M12,multi_tool,Trace a PubChem compound to target activities and supporting publications,draft
+M13,multi_tool,Compare ChEMBL activity records only after normalizing compatible units,draft
+M14,multi_tool,Identify contradictory evidence for a target and report uncertainty,draft
+M15,multi_tool,Produce a reproducible research report with identifiers warnings and job provenance,draft
+D01,data_qsar,Inspect attachment ATTACHMENT_ID and report its schema without exposing full rows,draft
+D02,data_qsar,Summarize numeric columns in attachment ATTACHMENT_ID,draft
+D03,data_qsar,Clean and canonicalize the SMILES column in attachment ATTACHMENT_ID,draft
+D04,data_qsar,Remove invalid and duplicate molecules from attachment ATTACHMENT_ID,draft
+D05,data_qsar,Filter attachment ATTACHMENT_ID to Label values above 6,draft
+D06,data_qsar,Create a histogram of Label from attachment ATTACHMENT_ID,draft
+D07,data_qsar,Check whether attachment ATTACHMENT_ID is ready for regression QSAR,draft
+D08,data_qsar,Check whether binary labels in attachment ATTACHMENT_ID are encoded as zero and one,draft
+D09,data_qsar,Explain the scaffold split sizes for a queued QSAR job,draft
+D10,data_qsar,Compare a user QSAR model metric with its immutable training manifest,draft
+D11,data_qsar,Identify invalid SMILES reported by a QSAR result artifact,draft
+D12,data_qsar,Reuse USER_MODEL_ID to predict three supplied SMILES,draft
+D13,data_qsar,Report user model version dataset checksum and random seed,draft
+D14,data_qsar,Cancel a queued QSAR job and verify its terminal state,draft
+D15,data_qsar,Retry a transiently failed allowlisted job exactly once,draft

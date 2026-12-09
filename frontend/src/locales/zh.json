@@ -1,0 +1,924 @@
+{
+  "common": {
+    "appName": "DrugMiner",
+    "loading": "加载中...",
+    "error": "错误",
+    "success": "成功",
+    "submit": "提交",
+    "cancel": "取消",
+    "save": "保存",
+    "delete": "删除",
+    "copy": "复制",
+    "download": "下载",
+    "upload": "上传",
+    "back": "返回",
+    "next": "下一步",
+    "search": "搜索",
+    "clear": "清除",
+    "reset": "重置",
+    "close": "关闭",
+    "yes": "是",
+    "no": "否",
+    "available": "可用",
+    "notInstalled": "未安装",
+    "startChat": "开始对话",
+    "backToTools": "返回工具",
+    "default": "默认",
+    "watchTutorial": "观看教程"
+  },
+  "nav": {
+    "home": "首页",
+    "tools": "工具",
+    "about": "关于",
+    "contact": "帮助",
+    "playground": "体验中心",
+    "docs": "API文档",
+    "aiChat": "智能体",
+    "jobs": "任务"
+  },
+  "home": {
+    "title": "AI驱动的药物发现",
+    "subtitle": "DrugMiner 是您的智能药物发现伙伴——基于先进的Ouroboros深度学习模型，提供分子分析、ADMET性质预测和从头分子生成能力，加速您的小分子药物研发之旅。",
+    "heroTitle1": "加速小分子药物发现",
+    "heroTitle2": "AI赋能创新",
+    "getStarted": "启动智能体",
+    "exploreTools": "探索工具",
+    "powerfulTools": "强大的发现工具",
+    "powerfulToolsDesc": "访问一套全面的分子分析和生成工具，专为现代药物发现工作流程设计。",
+    "whyChoose": "为什么选择DrugMiner?",
+    "whyChooseDesc": "由最先进的Ouroboros深度学习技术驱动，专为小分子药物研发优化设计。",
+    "readyToStart": "准备开始发现了吗？",
+    "readyToStartDesc": "立即开始与AI助手对话，探索化学空间，设计创新药物分子。",
+    "features": {
+      "moleculeAnalysis": {
+        "title": "分子分析",
+        "description": "验证SMILES字符串，可视化分子结构，计算QED、SA评分和药物相似性指标。"
+      },
+      "similaritySearch": {
+        "title": "相似性搜索",
+        "description": "使用药效团指纹或Ouroboros神经嵌入在化合物库中快速发现结构相似分子。"
+      },
+      "propertyPrediction": {
+        "title": "ADMET预测",
+        "description": "基于Ouroboros模型预测Caco-2渗透性、溶解度、亲脂性等关键药代动力学性质。"
+      },
+      "moleculeGeneration": {
+        "title": "分子生成",
+        "description": "通过骨架跳跃、多目标优化和化学空间迁移，智能设计全新候选药物分子。"
+      },
+      "virtualScreening": {
+        "title": "虚拟筛选",
+        "description": "整合Boltz2、AutoDock Vina等对接方法，预测蛋白质-配体结合亲和力，高效筛选先导化合物。"
+      },
+      "aiChat": {
+        "title": "智能体助手",
+        "description": "与ReAct智能体交互，通过自然语言整合所有工具。"
+      }
+    },
+    "highlights": {
+      "ouroborosModel": {
+        "title": "Ouroboros模型",
+        "description": "用于化学空间表示的最先进分子编码器"
+      },
+      "fastPredictions": {
+        "title": "快速预测",
+        "description": "GPU加速推理实现快速性质预测"
+      },
+      "validatedModels": {
+        "title": "验证模型",
+        "description": "在Caco-2、溶解度和亲脂性数据集上训练"
+      },
+      "restfulApi": {
+        "title": "RESTful API",
+        "description": "轻松集成到您现有的药物发现管线"
+      }
+    }
+  },
+  "tools": {
+    "pageTitle": "发现工具",
+    "pageDescription": "一套全面的AI驱动分子分析和药物发现工具。",
+    "openTool": "打开工具",
+    "moleculeAnalysis": {
+      "title": "分子分析"
+    },
+    "similaritySearch": {
+      "title": "相似性搜索"
+    },
+    "propertyPrediction": {
+      "title": "性质预测"
+    },
+    "moleculeGeneration": {
+      "title": "分子生成"
+    },
+    "virtualScreening": {
+      "title": "虚拟筛选"
+    },
+    "validation": {
+      "title": "分子验证",
+      "description": "验证SMILES字符串并计算分子描述符，包括分子量、LogP、TPSA等。",
+      "features": {
+        "smiles": "SMILES验证",
+        "descriptors": "分子描述符",
+        "standardization": "标准化"
+      }
+    },
+    "similarity": {
+      "title": "相似性搜索",
+      "description": "使用Ouroboros AI嵌入从精选的化学数据库中查找结构相似的分子。",
+      "features": {
+        "embedding": "基于嵌入的搜索",
+        "datasets": "多个数据集",
+        "topk": "Top-K结果"
+      }
+    },
+    "ouroborosSimilarity": {
+      "title": "Ouroboros相似性",
+      "description": "使用Ouroboros_M1c embedding余弦相似性比较两个分子，或对上传SMILES列表排序。",
+      "features": {
+        "pair": "分子对比较",
+        "csv": "CSV目标列表",
+        "embedding": "M1c嵌入"
+      }
+    },
+    "prediction": {
+      "title": "性质预测",
+      "description": "使用验证的深度学习模型预测ADMET性质、毒性、溶解度和生物活性。",
+      "features": {
+        "caco2": "Caco-2渗透性",
+        "lipophilicity": "亲脂性",
+        "solubility": "溶解度",
+        "sa": "合成可及性"
+      }
+    },
+    "qsar": {
+      "title": "自定义QSAR建模",
+      "description": "上传自己的SMILES-性质数据集，训练Ouroboros_M1c QSAR模型并查看测试集评估指标。",
+      "features": {
+        "upload": "CSV上传",
+        "training": "用户自训练模型",
+        "metrics": "测试集指标"
+      }
+    },
+    "generation": {
+      "title": "分子生成",
+      "description": "使用最先进的生成模型生成具有所需性质的新型药物分子。",
+      "features": {
+        "denovo": "从头生成",
+        "optimization": "性质优化",
+        "scaffold": "骨架跳跃",
+        "fusion": "化学融合"
+      }
+    },
+    "screening": {
+      "title": "虚拟筛选",
+      "description": "使用Boltz2预测蛋白质-配体结合亲和力，识别有前景的先导化合物。",
+      "features": {
+        "affinity": "亲和力预测",
+        "ranking": "排序算法",
+        "boltz2": "Boltz2模型"
+      }
+    },
+    "molecularDocking": {
+      "title": "分子对接",
+      "description": "上传靶标和配体，调用XDock完成分子对接，并下载评分矩阵、HTML报告和完整结果包。",
+      "features": {
+        "xdock": "XDock流水线",
+        "targets": "多靶标对接",
+        "report": "HTML与ZIP输出"
+      }
+    }
+  },
+  "generation": {
+    "title": "分子生成",
+    "subtitle": "使用AI生成新型药物分子",
+    "inputSmiles": "输入SMILES（可选）",
+    "inputPlaceholder": "输入一个SMILES字符串作为起点...",
+    "loadExample": "加载示例",
+    "generationMethod": "生成方法",
+    "seedSmiles": "种子SMILES",
+    "seedPlaceholder": "输入作为生成起点的分子SMILES",
+    "targetSmiles": "目标SMILES",
+    "targetPlaceholder": "输入迁移的目标分子SMILES",
+    "selectNavigators": "选择优化属性",
+    "poweredBy": "由Ouroboros模型驱动",
+    "poweredByDesc": "使用Ouroboros深度生成模型进行化学空间探索。根据请求的分子数量，生成可能需要30-60秒。",
+    "modes": {
+      "scaffoldHopping": {
+        "name": "骨架跃迁",
+        "description": "生成具有相似药效团但结构多样的分子"
+      },
+      "optimization": {
+        "name": "性质优化",
+        "description": "使用Ouroboros导航器优化分子性质"
+      },
+      "randomWalk": {
+        "name": "随机游走",
+        "description": "从种子分子开始在化学空间中进行随机探索"
+      },
+      "migration": {
+        "name": "化学迁移",
+        "description": "从种子分子向目标结构迁移"
+      },
+      "fusion": {
+        "name": "化学融合",
+        "description": "融合两个目标组的分子以创建嵌合分子"
+      }
+    },
+    "methods": {
+      "exploration": {
+        "name": "化学探索",
+        "description": "在种子分子周围探索化学空间"
+      },
+      "migration": {
+        "name": "化学迁移",
+        "description": "向目标性质迁移"
+      },
+      "fusion": {
+        "name": "化学融合",
+        "description": "结合多个分子的特征"
+      }
+    },
+    "parameters": "高级参数",
+    "advancedParameters": "高级参数",
+    "numMolecules": "分子数量",
+    "steps": "生成步数",
+    "stepsHint": "优化步数 (100-1200)",
+    "temperature": "温度",
+    "temperatureHint": "采样温度 - 值越高多样性越大 (0.1-1.0)",
+    "replica": "复制数",
+    "replicaHint": "生成的复制数量 (1-100)",
+    "learningRate": "学习率",
+    "learningRateHint": "性质优化的学习率 (1e-5 到 1e-4)",
+    "loudness": "噪声强度",
+    "loudnessHint": "潜在空间探索的噪声水平 (0.1-0.8)",
+    "generate": "生成分子",
+    "generating": "生成中...",
+    "results": "生成的分子",
+    "noResults": "尚未生成分子",
+    "examples": "示例",
+    "selected": "已选择",
+    "molecules": "个分子",
+    "fusionError": "每个融合组必须至少包含1个分子",
+    "fusionGroup1": "目标组 1",
+    "fusionGroup2": "目标组 2",
+    "fusionGroup1Placeholder": "输入组 1 的 SMILES（每行一个）\n示例：\nCC(=O)Oc1ccccc1C(=O)O\nCCO",
+    "fusionGroup2Placeholder": "输入组 2 的 SMILES（每行一个）\n示例：\nCCCCCCCCCCCCCCCC\nCCCCCC",
+    "fusionInfo": {
+      "title": "化学融合",
+      "description": "融合两个目标组的分子，创建嵌合分子，结合两个组的特性。每个组至少输入1个SMILES。"
+    }
+  },
+  "screening": {
+    "title": "虚拟筛选",
+    "subtitle": "使用多种对接方法预测蛋白质-配体结合亲和力",
+    "smilesInput": "配体SMILES列表（每行一个）",
+    "drawMolecule": "绘制分子",
+    "proteinSequence": "蛋白质序列（氨基酸）",
+    "proteinPlaceholder": "输入蛋白质氨基酸序列（例如，MKTAYIAKQRQ...）",
+    "loadExampleCompounds": "加载示例化合物",
+    "loadExampleProtein": "加载示例蛋白质",
+    "topResults": "返回结果数量",
+    "predictAffinity": "预测结合亲和力",
+    "predictingAffinity": "预测亲和力中...",
+    "affinityResults": "亲和力预测结果",
+    "processedSuccess": "{{success}} / {{total}} 个配体处理成功",
+    "uploadCsv": "上传CSV/TXT",
+    "csvHint": "支持CSV格式（需含SMILES列）",
+    "boltz2Info": {
+      "title": "Boltz2亲和力预测",
+      "point1": "使用深度学习结构预测",
+      "point2": "返回log10(IC50)，单位μM（越低越强）",
+      "point3": "处理时间：每个配体1-10分钟"
+    },
+    "vinaInfo": {
+      "point1": "经典物理学分子对接",
+      "point2": "返回结合能 (kcal/mol, 越低越好)",
+      "point3": "需要 PDB ID 或上传蛋白质结构",
+      "point4": "速度: 每个配体约 1-5 分钟",
+      "examples": "示例蛋白质"
+    },
+    "diffdockInfo": {
+      "point1": "AI 驱动的分子对接",
+      "point2": "支持 GPU 加速",
+      "point3": "适合高通量筛选",
+      "point4": "生成多个对接姿势"
+    },
+    "columns": {
+      "rank": "排名",
+      "smiles": "SMILES",
+      "log10IC50": "log₁₀(IC50)",
+      "binderProb": "结合概率",
+      "strength": "强度"
+    },
+    "strength": {
+      "veryStrong": "非常强",
+      "strong": "强",
+      "moderate": "中等",
+      "weak": "弱",
+      "na": "N/A"
+    },
+    "emailNotification": {
+      "enable": "任务完成后发送邮件通知",
+      "placeholder": "请输入您的邮箱地址",
+      "hint": "长时间运行的任务完成后，结果将发送到您的邮箱"
+    },
+    "estimatedTime": "预计时间",
+    "minutes": "分钟"
+  },
+  "prediction": {
+    "title": "性质预测",
+    "subtitle": "使用Ouroboros QSAR模型预测分子性质",
+    "inputSmiles": "输入SMILES",
+    "drawMolecule": "绘制分子",
+    "selectPredictor": "选择预测模型",
+    "loadingPredictors": "加载可用预测器...",
+    "noPredictors": "没有可用的预测器。请确保模型目录包含已训练的预测器。",
+    "infoTitle": "Ouroboros QSAR预测",
+    "infoDesc": "使用训练好的Ouroboros性质预测器估算分子性质。每行输入一个SMILES或用逗号分隔。",
+    "placeholder": "输入SMILES字符串（每行一个）\n例如：\nCC(=O)Oc1ccccc1C(=O)O\nCC(C)Cc1ccc(cc1)C(C)C(=O)O",
+    "inputHint": "最多输入100个SMILES字符串，每行一个",
+    "uploadCsv": "上传CSV",
+    "loadExample": "加载示例",
+    "predict": "预测性质",
+    "predicting": "正在预测性质...",
+    "results": "预测结果",
+    "taskType": "任务类型",
+    "errorNoSmiles": "请输入至少一个SMILES字符串",
+    "errorFailed": "预测失败，请重试"
+  },
+  "about": {
+    "title": "DrugMiner 文档",
+    "subtitle": "一个全面的AI驱动分子分析、性质预测和从头分子生成平台，基于Ouroboros深度学习模型。",
+    "documentation": "文档",
+    "nav": {
+      "overview": "平台概述",
+      "userguide": "使用指南",
+      "architecture": "模型架构",
+      "features": "核心功能",
+      "api": "API文档",
+      "input": "输入要求",
+      "limitations": "使用限制",
+      "installation": "本地安装"
+    },
+    "tech": {
+      "ouroboros": "用于骨架跳跃和优化的生成式分子模型",
+      "pharmprofiler": "药效团指纹编码器",
+      "pytorch": "深度学习框架",
+      "fastapi": "高性能异步API后端",
+      "react": "现代响应式前端框架",
+      "rdkit": "化学信息学工具包"
+    },
+    "features": {
+      "analysis": {
+        "title": "分子分析",
+        "description": "验证SMILES、可视化结构、计算QED、SA评分和分子性质。"
+      },
+      "similarity": {
+        "title": "相似性搜索",
+        "description": "使用PharmProfiler指纹或Ouroboros深度嵌入查找相似分子。"
+      },
+      "prediction": {
+        "title": "性质预测",
+        "description": "使用微调的神经网络预测器预测Caco-2、溶解度、亲脂性。"
+      },
+      "generation": {
+        "title": "分子生成",
+        "description": "使用骨架跳跃、优化、随机游走、迁移和化学融合模式生成分子。"
+      },
+      "screening": {
+        "title": "虚拟筛选",
+        "description": "使用药效团和嵌入相似性筛选化合物库。"
+      },
+      "agent": {
+        "title": "AI智能体",
+        "description": "基于ReAct的智能体，通过自然语言与所有平台功能交互。"
+      }
+    },
+    "api": {
+      "categories": {
+        "analysis": "分子分析",
+        "prediction": "性质预测",
+        "similarity": "相似性搜索",
+        "generation": "分子生成",
+        "agent": "AI智能体"
+      },
+      "endpoints": {
+        "validate": "验证SMILES并计算性质",
+        "encode": "获取分子嵌入",
+        "cluster": "按相似性聚类分子",
+        "predict": "预测分子性质",
+        "available": "列出可用预测器",
+        "similarity": "单分子相似性搜索",
+        "batch": "批量相似性筛选",
+        "simple": "使用Ouroboros生成分子",
+        "check": "检查分子重建",
+        "exploration": "化学空间探索",
+        "migration": "化学迁移",
+        "fusion": "分子融合",
+        "chat": "与ReAct智能体对话",
+        "tools": "列出可用智能体工具"
+      }
+    },
+    "modes": {
+      "scaffold": {
+        "mode": "骨架跳跃",
+        "description": "生成具有相似药效团特征但不同2D结构的分子",
+        "useCase": "发现具有相似活性的新骨架"
+      },
+      "optimization": {
+        "mode": "性质优化",
+        "description": "使用训练的预测器作为导航器优化分子性质",
+        "useCase": "在保持活性的同时改善ADMET性质"
+      },
+      "randomwalk": {
+        "mode": "随机游走",
+        "description": "从种子分子在编码空间中进行随机探索",
+        "useCase": "探索先导化合物周围的化学多样性"
+      },
+      "migration": {
+        "mode": "化学迁移",
+        "description": "在编码空间中将种子分子转化为目标分子",
+        "useCase": "理解结构转化路径"
+      }
+    },
+    "overview": {
+      "intro": "DrugMiner 是一个综合性的Web服务平台，提供可扩展的高通量分子分析、性质预测和从头分子生成能力。",
+      "description": "该平台将最先进的神经网络与基于ReAct的智能对话界面相结合，使研究人员能够通过自然语言对话与复杂的分子分析工具进行自然交互。",
+      "capabilities": "服务能力",
+      "imageCaption": "Ouroboros 分子基础模型架构",
+      "demoVideo": "演示视频",
+      "api": {
+        "title": "高性能API",
+        "description": "基于FastAPI的可扩展预测和生成服务"
+      },
+      "libraries": {
+        "title": "化合物库",
+        "description": "预索引数据库，包括MolGlueDB和多样性集合"
+      },
+      "agent": {
+        "title": "AI智能体",
+        "description": "基于ReAct的智能体，用于自主任务执行"
+      },
+      "generative": {
+        "title": "生成模型",
+        "description": "Ouroboros模型用于骨架跳跃和优化"
+      },
+      "techStack": "技术栈"
+    },
+    "architecture": {
+      "description": "Ouroboros模型采用复杂的编码器-解码器架构进行分子表示学习和生成。系统通过可配置的生成策略支持多种操作模式。",
+      "coreComponents": "核心组件",
+      "encoder": {
+        "title": "分子编码器",
+        "description": "将分子结构映射到连续潜在表示的深度神经网络，捕获结构和药效团特征。"
+      },
+      "decoder": {
+        "title": "解码器/生成器",
+        "description": "从潜在空间表示生成有效SMILES字符串的自回归模型，确保化学有效性。"
+      },
+      "predictors": {
+        "title": "性质预测器",
+        "description": "用于预测ADMET性质的微调神经网络头，包括Caco-2渗透性、溶解度和亲脂性。"
+      },
+      "pooling": {
+        "title": "池化层",
+        "description": "将标记级表示组合成固定大小分子嵌入的聚合机制，用于下游任务。"
+      },
+      "generationModes": "生成模式"
+    },
+    "apiDoc": {
+      "description": "DrugMiner提供RESTful API，用于编程访问所有平台功能。所有端点接受JSON负载并返回JSON响应。",
+      "method": "方法",
+      "endpoint": "端点",
+      "descriptionCol": "描述",
+      "interactiveTitle": "交互式API文档：",
+      "interactiveDesc": "访问 /api/docs 获取带有请求/响应示例的交互式Swagger文档。"
+    },
+    "input": {
+      "smiles": {
+        "title": "SMILES输入",
+        "valid": "有效的SMILES字符串格式",
+        "canonical": "支持标准或异构SMILES",
+        "stereo": "指定时保留立体化学",
+        "auto": "自动验证和标准化"
+      },
+      "generation": {
+        "title": "生成参数",
+        "replica": "复制数",
+        "steps": "步数",
+        "temp": "温度",
+        "noise": "噪声水平",
+        "lr": "学习率"
+      },
+      "similarity": {
+        "title": "相似性搜索",
+        "single": "单个或多个查询SMILES",
+        "method": "PharmProfiler或Ouroboros嵌入方法",
+        "topk": "可配置的top-K结果（1-100）",
+        "libraries": "多个化合物库可用"
+      },
+      "prediction": {
+        "title": "性质预测",
+        "caco2": "Caco-2渗透性预测",
+        "solubility": "水溶性预测",
+        "lipo": "亲脂性（LogP）预测",
+        "batch": "支持批量预测"
+      }
+    },
+    "limitations": {
+      "title": "限制与最佳实践",
+      "current": {
+        "title": "当前限制",
+        "items": [
+          "生成质量取决于种子分子复杂性",
+          "性质预测器在有限ADMET端点上训练",
+          "大分子可能处理时间较长",
+          "并发生成任务可能排队",
+          "模型最适合类药物化学空间"
+        ]
+      },
+      "bestPractices": {
+        "title": "最佳实践",
+        "items": [
+          "使用有效的标准SMILES以获得最佳结果",
+          "从默认参数开始，然后优化",
+          "生成前检查分子重建",
+          "根据用例使用适当的相似性方法",
+          "实验验证生成的分子"
+        ]
+      }
+    },
+    "installation": {
+      "description": "DrugMiner可以在本地部署用于开发或私人使用。以下说明将帮助您设置完整的平台。",
+      "requirements": "系统要求",
+      "hardware": {
+        "title": "硬件",
+        "min": "最低",
+        "storage": "存储",
+        "gpu": "可选（NVIDIA CUDA用于更快推理）"
+      },
+      "software": {
+        "title": "软件",
+        "frontend": "用于前端"
+      },
+      "quickStart": "快速开始"
+    },
+    "links": {
+      "github": "探索工具",
+      "githubDesc": "打开分子发现工具箱",
+      "apiDocs": "API文档",
+      "apiDocsDesc": "交互式Swagger文档"
+    }
+  },
+  "contact": {
+    "title": "帮助与资源",
+    "subtitle": "了解工具与工作流程，开始下一项药物发现任务。",
+    "guideTitle": "使用指南",
+    "guideDescription": "了解如何准备输入并使用分子发现工具。",
+    "toolsTitle": "探索工具",
+    "toolsDescription": "分析分子、筛选化合物并检查三维结构。",
+    "agentTitle": "与 Agent 协作",
+    "agentDescription": "描述研究问题，与 Agent 一起推进任务。",
+    "apiTitle": "API 参考",
+    "apiDescription": "查看当前 DrugMiner 实例提供的接口。"
+  },
+  "validation": {
+    "title": "分子分析",
+    "subtitle": "可视化分子并计算RDKit分子描述符",
+    "inputSmiles": "SMILES字符串",
+    "drawMolecule": "绘制分子",
+    "placeholder": "输入SMILES字符串，例如CCO代表乙醇",
+    "tryExample": "试试示例：",
+    "analyze": "分析分子",
+    "analyzing": "分析中...",
+    "valid": "有效",
+    "invalid": "无效",
+    "results": "分析结果",
+    "structure": "分子结构",
+    "properties": "分子性质"
+  },
+  "similarity": {
+    "title": "相似性搜索",
+    "subtitle": "在化合物库中查找相似分子",
+    "querySmiles": "查询SMILES",
+    "profileSmiles": "配置SMILES（每行一个）",
+    "drawMolecule": "绘制分子",
+    "selectMethod": "搜索方法",
+    "selectLibrary": "化合物库",
+    "fingerprintType": "指纹类型",
+    "topK": "返回数量",
+    "numResults": "返回数量",
+    "search": "搜索",
+    "searching": "搜索中...",
+    "searchSimilar": "搜索相似分子",
+    "results": "搜索结果",
+    "noResults": "未找到相似分子",
+    "examples": "示例",
+    "methods": {
+      "fingerprint": {
+        "name": "分子指纹",
+        "description": "基于指纹的快速相似性搜索（单分子查询）"
+      },
+      "ouroboros": {
+        "name": "Ouroboros嵌入",
+        "description": "基于神经网络嵌入的AI相似性搜索（单分子查询）"
+      },
+      "pharmprofile": {
+        "name": "药效团分析器",
+        "description": "Ouroboros药效团谱筛选（多分子谱）"
+      }
+    },
+    "fingerprints": {
+      "morgan": {
+        "name": "Morgan (ECFP4)",
+        "description": "扩展连接指纹"
+      },
+      "rdkit": {
+        "name": "RDKit",
+        "description": "RDKit拓扑指纹"
+      },
+      "maccs": {
+        "name": "MACCS Keys",
+        "description": "166结构键指纹"
+      }
+    },
+    "placeholder": {
+      "single": "输入SMILES字符串搜索相似分子",
+      "multi": "输入多个SMILES（每行一个）定义药效团谱\n例如:\nCn1cnc2c1c(=O)n(c(=O)n2C)C\nCC(=O)Oc1ccccc1C(=O)O"
+    },
+    "libraryPath": "化合物库来自预定义的compound library",
+    "searchingLibrary": "正在搜索化合物库..."
+  },
+  "chat": {
+    "title": "DrugMiner",
+    "subtitle": "AI药物发现助手",
+    "welcome": "👋 你好！我是 **DrugMiner**，您的AI药物发现助手。\n\n我可以帮助您：\n- 🧪 **分子验证** - 检查SMILES并计算性质\n- 🔍 **相似性搜索** - 在数据库中查找相似化合物\n- 📊 **性质预测** - 预测ADMET等性质\n- ⚗️ **分子生成** - 设计新型分子\n- 🎯 **虚拟筛选** - 筛选化合物库\n\n只需描述您想做什么，我将指导您完成整个过程！",
+    "placeholder": "输入您的消息...",
+    "send": "发送",
+    "generateReport": "生成报告",
+    "clearChat": "清除对话",
+    "loadingConversation": "正在加载对话...",
+    "taskResumed": "正在恢复任务...",
+    "examples": {
+      "title": "示例提示",
+      "validate": "验证分子CCO（乙醇）",
+      "predict": "预测阿司匹林的溶解度",
+      "search": "查找与咖啡因相似的分子",
+      "generate": "生成5个药物样分子"
+    }
+  },
+  "footer": {
+    "copyright": "© 2025 智能药物发现与设计课题组. 保留所有权利。",
+    "builtWith": "基于Ouroboros分子基础模型构建",
+    "madeBy": "DrugMiner"
+  },
+  "language": {
+    "en": "English",
+    "zh": "中文",
+    "switchTo": "切换到"
+  },
+  "email": {
+    "notification": "邮件通知",
+    "enterEmail": "输入邮箱地址",
+    "enableNotification": "任务完成后发送邮件通知",
+    "sendResults": "发送结果到邮箱",
+    "sent": "邮件已发送",
+    "failed": "发送失败"
+  },
+  "jobs": {
+    "title": "任务状态",
+    "subtitle": "监控和管理您提交的任务",
+    "searchPlaceholder": "按ID或类型搜索任务...",
+    "allTypes": "所有类型",
+    "allStatuses": "所有状态",
+    "autoRefresh": "自动刷新",
+    "refresh": "刷新",
+    "clearCompleted": "清除已完成",
+    "noJobs": "未找到任务",
+    "confirmDelete": "确定要删除此任务吗？",
+    "confirmClearCompleted": "确定要清除所有已完成的任务吗？",
+    "stats": {
+      "total": "总计",
+      "pending": "等待中",
+      "running": "运行中",
+      "completed": "已完成",
+      "failed": "失败"
+    },
+    "status": {
+      "pending": "等待中",
+      "running": "运行中",
+      "completed": "已完成",
+      "failed": "失败",
+      "cancelled": "已取消"
+    },
+    "columns": {
+      "id": "任务ID",
+      "type": "类型",
+      "status": "状态",
+      "submitted": "提交时间",
+      "progress": "进度",
+      "actions": "操作"
+    },
+    "details": "任务详情",
+    "result": "结果",
+    "error": "错误",
+    "createdAt": "创建时间",
+    "updatedAt": "更新时间",
+    "email": "通知邮箱",
+    "viewInChat": "在聊天中查看",
+    "viewInChatHint": "在Agent聊天页面查看完整回复",
+    "downloadResult": "下载结果",
+    "expiresAt": "过期时间"
+  },
+  "taskInfo": {
+    "jobId": "任务ID",
+    "jobIdHint": "任务结果保存48小时，可在任务状态页面查看和下载",
+    "viewJobStatus": "查看任务状态",
+    "previousJobs": "历史任务",
+    "clickToLoad": "点击加载结果",
+    "loadingResults": "正在加载结果...",
+    "noResults": "未找到该任务的结果",
+    "loadError": "加载任务结果失败"
+  },
+  "moleculeDrawer": {
+    "externalEditors": "外部分子编辑器",
+    "securityNote": "由于浏览器安全限制，内嵌编辑器可能无法使用。请使用以下外部编辑器：",
+    "recommended": "推荐",
+    "drawInstructions": "在外部编辑器中绘制分子 → 导出 SMILES → 切换到 'SMILES' 模式粘贴",
+    "switchToSmiles": "切换到 SMILES 输入模式",
+    "cannotDisplay": "无法显示分子结构",
+    "checkFormat": "请检查 SMILES 格式是否正确",
+    "draw": "绘制",
+    "smiles": "SMILES",
+    "enterSmiles": "输入 SMILES 查看分子结构",
+    "orSelectExample": "或从示例分子中选择",
+    "exampleMolecules": "示例分子",
+    "copyFromEditor": "(从编辑器复制)",
+    "pasteSmiles": "从编辑器中复制 SMILES 粘贴到这里...",
+    "enterSmilesString": "输入 SMILES 字符串...",
+    "clear": "清空",
+    "externalEditor": "外部编辑器",
+    "cancel": "取消",
+    "useThisMolecule": "使用此分子"
+  },
+  "guide": {
+    "title": "工具使用指南",
+    "description": "各工具的详细文档，包括输入输出参数说明和最佳实践。",
+    "inputs": "输入参数",
+    "outputs": "输出参数",
+    "required": "必填",
+    "default": "默认",
+    "tips": "使用技巧",
+    "warning": "注意事项",
+    "example": "输入示例",
+    "videoTutorial": {
+      "title": "视频教程",
+      "description": "观看视频了解如何有效使用 DrugMiner。",
+      "notSupported": "您的浏览器不支持视频标签。",
+      "videos": {
+        "agent": {
+          "title": "AI智能体教程",
+          "description": "学习如何与 DrugMiner AI 智能体交互"
+        },
+        "similarity": {
+          "title": "相似性搜索",
+          "description": "在化合物库中查找相似分子"
+        },
+        "generation": {
+          "title": "分子生成",
+          "description": "生成具有所需性质的新分子"
+        },
+        "property": {
+          "title": "性质预测",
+          "description": "预测分子性质和ADMET"
+        },
+        "analysis": {
+          "title": "分子分析",
+          "description": "分析和可视化分子结构"
+        }
+      }
+    },
+    "tools": {
+      "validation": {
+        "title": "分子验证与分析",
+        "description": "验证SMILES并计算分子性质",
+        "inputs": {
+          "smiles": "表示分子的有效SMILES字符串"
+        },
+        "outputs": {
+          "valid": "SMILES是否化学有效",
+          "canonical": "标准化的规范SMILES表示",
+          "properties": "计算的分子性质（分子量、LogP、TPSA等）",
+          "image": "Base64编码的分子结构图像"
+        },
+        "tips": "在使用其他工具之前始终验证SMILES。无效的SMILES会导致下游分析错误。"
+      },
+      "similarity": {
+        "title": "相似性搜索",
+        "description": "在化合物库中查找相似分子",
+        "inputs": {
+          "query": "查询分子的SMILES字符串",
+          "method": "搜索方法：fingerprint（快速）、ouroboros（语义）或pharmprofile（多分子）",
+          "library": "要搜索的化合物库（如MolGlueDB、commercial）",
+          "topk": "返回的相似分子数量",
+          "fptype": "fingerprint方法使用的指纹类型"
+        },
+        "outputs": {
+          "results": "相似分子列表，包含SMILES和元数据",
+          "scores": "相似度分数（0-1，越高越相似）"
+        },
+        "tips": "使用'ouroboros'方法获得药理学意义上的相似性。使用'fingerprint'进行快速结构相似性搜索。"
+      },
+      "prediction": {
+        "title": "性质预测",
+        "description": "使用训练模型预测ADMET性质",
+        "inputs": {
+          "smiles": "SMILES字符串列表（每行一个或逗号分隔）",
+          "predictor": "使用的性质预测器"
+        },
+        "outputs": {
+          "predictions": "每个分子的预测性质值",
+          "tasktype": "预测是分类还是回归"
+        },
+        "tips": "Caco-2值为对数尺度。较高的值表示更好的渗透性。模型在类药物化学空间上训练。"
+      },
+      "generation": {
+        "title": "分子生成",
+        "description": "使用AI生成新分子",
+        "inputs": {
+          "seed": "生成的起始分子SMILES",
+          "target": "目标分子SMILES（仅用于迁移模式）",
+          "mode": "生成模式：scaffold_hopping、optimization、random_walk或migration",
+          "replica": "独立生成运行次数（更多=更多样化的结果）",
+          "steps": "优化步数（更多=更精细的结果）",
+          "navigators": "要优化的性质预测器",
+          "temp": "采样温度（更高=更多样化）",
+          "loudness": "潜在空间探索的噪声水平"
+        },
+        "outputs": {
+          "molecules": "生成的分子SMILES列表",
+          "similarity": "与种子分子的相似度分数",
+          "properties": "生成分子的计算性质"
+        },
+        "tips": "从默认参数开始。使用scaffold_hopping获得多样化类似物，使用optimization进行性质改进。",
+        "warning": "生成是计算密集型任务，可能需要1-10分钟。建议从低replica_num(3)和steps(200)开始。"
+      },
+      "screening": {
+        "title": "虚拟筛选（Boltz2）",
+        "description": "预测蛋白质-配体结合亲和力",
+        "inputs": {
+          "smiles": "要筛选的配体SMILES列表",
+          "protein": "蛋白质氨基酸序列",
+          "topk": "返回的最佳结果数量"
+        },
+        "outputs": {
+          "rankings": "按预测亲和力排序的配体",
+          "ic50": "预测的log10(IC50)值，单位μM",
+          "binder": "作为结合剂的概率（0-1）"
+        },
+        "tips": "较低的log10(IC50)表示更强的结合。低于1.0（< 10 μM）的值通常被认为是活性的。",
+        "warning": "Boltz2预测每个配体需要1-10分钟。对于大规模筛选建议使用邮件通知。"
+      },
+      "agent": {
+        "title": "智能体助手",
+        "description": "所有工具的自然语言界面",
+        "inputs": {
+          "message": "用自然语言描述您的问题或任务",
+          "history": "之前的对话历史以提供上下文"
+        },
+        "outputs": {
+          "response": "AI助手的回复，包含分析和结果",
+          "toolcalls": "智能体调用的工具列表"
+        },
+        "tips": "具体说明您想要什么。直接包含SMILES字符串。询问局限性并建议替代方案。"
+      }
+    },
+    "generalTips": {
+      "title": "通用最佳实践",
+      "tip1": "在使用其他工具之前始终验证SMILES",
+      "tip2": "在生成之前检查分子重建质量",
+      "tip3": "先使用默认参数，然后根据结果进行优化",
+      "tip4": "对于大型数据集，考虑使用批量端点或邮件通知",
+      "tip5": "生成和筛选任务是GPU密集型的，可能需要几分钟"
+    }
+  },
+  "progress": {
+    "title": "任务进度",
+    "running": "任务进行中",
+    "initializing": "初始化中...",
+    "steps": "步骤",
+    "stage": {
+      "pending": "等待中",
+      "loading_model": "加载模型",
+      "preprocessing": "预处理",
+      "generating": "生成中",
+      "post_processing": "后处理",
+      "completed": "已完成",
+      "failed": "失败"
+    },
+    "estimatedTime": "预计时间",
+    "elapsedTime": "已用时间",
+    "modelLoadingNote": "首次运行时模型加载通常需要30-60秒",
+    "generationNote": "生成时间取决于步数和副本数"
+  }
+}

@@ -1,0 +1,12 @@
+name: drugminer
+channels:
+  - conda-forge
+dependencies:
+  - python=3.9
+  - pip=24.3
+  - setuptools
+  - wheel
+  - pip:
+      - -r environments/requirements/scientific-cu121.txt
+      - -r environments/requirements/agent.txt
+      - -r environments/requirements/queue.txt

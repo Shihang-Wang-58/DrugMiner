@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "ouroboros": {
+      "command": "python",
+      "args": ["-m", "ouroboros_agent.mcp.server"],
+      "cwd": "${OUROBOROS_ROOT}",
+      "env": {
+        "PYTHONPATH": "${OUROBOROS_ROOT}"
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+question_id,question,expected_identifiers,review_status
+DEV-G01,What is the reviewed human UniProt accession for EGFR?,UNIPROT:P00533,seeded
+DEV-G02,Which ChEMBL target represents human EGFR as a single protein?,CHEMBL:CHEMBL203,seeded
+DEV-G03,Which compound is PubChem CID 2244?,PUBCHEM:2244,seeded
+DEV-G04,Which PDB identifier is requested by the token 1M17?,PDB:1M17,seeded
+DEV-G05,What is the reviewed human UniProt accession for CDK2?,UNIPROT:P24941,seeded

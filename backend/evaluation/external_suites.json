@@ -1,0 +1,51 @@
+{
+  "schema_version": "3.0",
+  "suites": {
+    "labbench2": {
+      "repository": "https://github.com/EdisonScientific/labbench2",
+      "commit": "c028ecdcf144b55ffcd92b68be45081df5628c20",
+      "archive_url": "https://github.com/EdisonScientific/labbench2/archive/c028ecdcf144b55ffcd92b68be45081df5628c20.tar.gz",
+      "sha256": "09ec3b78d904a0f1b99a21d31b1442c1f64066ed0895984a2607d409a3007d00",
+      "license": "CC-BY-SA-4.0",
+      "dataset": "EdisonScientific/labbench2",
+      "dataset_revision": "27d12d72af24e3f70db8a99df63e567366cbdb80",
+      "dataset_access": "gated-auto",
+      "tags": ["litqa3", "dbqa2"],
+      "mode": "inject"
+    },
+    "smdd_lite": {
+      "repository": "https://github.com/t7rs/SMDD-Bench",
+      "commit": "359ef1d7c042b85fc1c544662b4fd6fb381f346f",
+      "archive_url": "https://github.com/t7rs/SMDD-Bench/archive/359ef1d7c042b85fc1c544662b4fd6fb381f346f.tar.gz",
+      "sha256": "05fe7b8b1ab172b22b714cd3b60dbb7af8a1acc6042b2028ba928309a14aed4a",
+      "source_license": "not-declared",
+      "dataset": "extremelyconfused/smdd-bench",
+      "dataset_revision": "77a71c968917c5dbd4c70b143e96b2753dde35c4",
+      "dataset_file": "tasks_4_4_final.tar.gz",
+      "dataset_file_sha256": "fb0862547be8428bf4f25f21ede8faa990c6d72d21747b6e719bfc010d52c59b",
+      "dataset_file_size": 3453986898,
+      "dataset_license": "Apache-2.0",
+      "task_file": "lite/tasks_lite.txt",
+      "task_file_sha256": "d647b0b2c886222fbbaa0b032407d0dc2d618bc1fbfb166a01700b2a5db7e895",
+      "required_tasks": 100,
+      "required_total_tasks": 500,
+      "requires_gpu": true,
+      "redistribute_source": false
+    },
+    "tdc_admet": {
+      "role": "secondary_component_baseline",
+      "repository": "https://github.com/mims-harvard/TDC",
+      "package": "PyTDC==1.1.15",
+      "license": "MIT",
+      "datasets": ["Caco2_Wang", "Lipophilicity_AstraZeneca", "Solubility_AqSolDB", "BBB_Martins"]
+    },
+    "posebusters": {
+      "role": "secondary_component_baseline",
+      "repository": "https://github.com/maabuu/posebusters",
+      "source_url": "https://zenodo.org/records/8278563",
+      "doi": "10.5281/zenodo.8278563",
+      "package": "posebusters==0.3.7",
+      "license": "MIT"
+    }
+  }
+}

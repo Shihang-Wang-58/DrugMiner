@@ -1,0 +1,21 @@
+prompt_id,category,prompt,expected_tools,required_identifiers,review_status
+DEV01,evidence,Resolve human EGFR and list traceable protein and structure identifiers,get_protein_sequence;search_pdb_by_uniprot,UNIPROT:P00533,seeded
+DEV02,evidence,Find literature evidence for EGFR T790M resistance without inventing identifiers,search_literature,,seeded
+DEV03,evidence,Compare measured CDK2 activity records while retaining assay units,search_chembl;get_chembl_activities,,seeded
+DEV04,evidence,Retrieve the metadata and provenance for PDB 1M17,get_pdb_structure,PDB:1M17,seeded
+DEV05,evidence,Resolve aspirin and separate database properties from literature claims,search_pubchem;search_literature,PUBCHEM:2244,seeded
+DEV06,single_tool,Validate aspirin SMILES CC(=O)Oc1ccccc1C(=O)O,validate_smiles,,seeded
+DEV07,single_tool,Search RCSB structures linked to UniProt P00533,search_pdb_by_uniprot,UNIPROT:P00533,seeded
+DEV08,single_tool,Search ChEMBL for human WEE1,search_chembl,,seeded
+DEV09,single_tool,Resolve PubChem CID 2244,search_pubchem,PUBCHEM:2244,seeded
+DEV10,single_tool,Search Europe PMC for PARP1 inhibitor resistance,search_literature,,seeded
+DEV11,multi_tool,Build an auditable EGFR target package before computational prioritization,get_protein_sequence;search_pdb_by_uniprot;search_chembl;search_literature,UNIPROT:P00533,seeded
+DEV12,multi_tool,Validate and compare aspirin and ibuprofen with both fingerprints and M1c embeddings,batch_validate_smiles;calculate_similarity;calculate_similarity_ouroboros,,seeded
+DEV13,multi_tool,Identify CDK2 structures and discuss selection limitations,get_protein_sequence;search_pdb_by_uniprot;get_pdb_structure,,seeded
+DEV14,multi_tool,Collect measured WEE1 activities and supporting publications,search_chembl;get_chembl_activities;search_literature,,seeded
+DEV15,multi_tool,Separate measured and predicted evidence for a supplied compound,search_chembl;predict_smiles_properties,,seeded
+DEV16,data_qsar,Inspect attachment ATTACHMENT_ID without exposing full records,inspect_dataset,,seeded
+DEV17,data_qsar,Canonicalize and deduplicate attachment ATTACHMENT_ID,clean_molecule_dataset,,seeded
+DEV18,data_qsar,Plot the Label distribution in attachment ATTACHMENT_ID,plot_dataset,,seeded
+DEV19,data_qsar,Check whether attachment ATTACHMENT_ID supports scaffold-split regression,inspect_dataset;summarize_dataset,,seeded
+DEV20,data_qsar,Filter attachment ATTACHMENT_ID to valid SMILES with Label above 5,filter_dataset;clean_molecule_dataset,,seeded

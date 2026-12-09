@@ -1,0 +1,130 @@
+{
+  "schema_version": "3.0",
+  "benchmark_id": "drugminer-system-v3",
+  "scope": "system-level drug-discovery agent and persisted workflow evaluation",
+  "models": {
+    "catalog": "evaluation/model_profiles.json",
+    "primary_profile": "deepseek_full",
+    "secondary_profile": "qwen3_30b_a3b_local",
+    "secondary_policy": {
+      "required_cases": 20,
+      "selection": "stratified_file_order",
+      "categories": {
+        "evidence": 5,
+        "single_tool": 5,
+        "multi_tool": 5,
+        "data_qsar": 5
+      },
+      "variants": [
+        "direct_llm",
+        "react_tools_all",
+        "react_tools_routed",
+        "react_routed_skill"
+      ],
+      "repeats": 1,
+      "random_seeds": [2026]
+    }
+  },
+  "agent": {
+    "dev_file": "evaluation/cases/agent_dev.v3.jsonl",
+    "test_file_env": "DRUGMINER_SEALED_CASES_PATH",
+    "required_dev_cases": 20,
+    "required_test_cases": 60,
+    "categories": {
+      "evidence": 15,
+      "single_tool": 15,
+      "multi_tool": 15,
+      "data_qsar": 15
+    },
+    "variants": [
+      "direct_llm",
+      "react_tools_all",
+      "react_tools_routed",
+      "react_routed_skill"
+    ],
+    "repeats": 3,
+    "random_seeds": [1207, 2026, 3407],
+    "temperature": 0,
+    "primary_result": "evaluation/results/agent-primary.jsonl",
+    "secondary_result": "evaluation/results/agent-secondary.jsonl"
+  },
+  "campaign": {
+    "dev_file": "evaluation/cases/campaign.v3.jsonl",
+    "test_file_env": "DRUGMINER_SEALED_CAMPAIGN_CASES_PATH",
+    "required_cases": 18,
+    "categories": {
+      "evidence_review": 6,
+      "hypothesis_discovery": 6,
+      "candidate_triage": 6
+    },
+    "variants": [
+      "campaign_critic_enabled",
+      "campaign_critic_disabled"
+    ],
+    "repeats": 1,
+    "random_seeds": [2026],
+    "result": "evaluation/results/campaign.jsonl",
+    "expert_reviewers": 2,
+    "adjudicator_required": true,
+    "adjudication_threshold_points": 2,
+    "review_key": "evaluation/private/review-keys/campaign.key.json",
+    "review_result": "evaluation/reviews/adjudicated.json"
+  },
+  "external": {
+    "suite_config": "evaluation/external_suites.json",
+    "labbench2": {
+      "tags": {
+        "litqa3": 168,
+        "dbqa2": 86
+      },
+      "mode": "inject",
+      "variant": "react_routed_skill",
+      "results": {
+        "litqa3": "evaluation/results/labbench2/litqa3.json",
+        "dbqa2": "evaluation/results/labbench2/dbqa2.json"
+      }
+    },
+    "smdd_lite": {
+      "required_tasks": 100,
+      "agent_mode": "official_standardized_harness",
+      "result": "evaluation/results/smdd-lite.json"
+    }
+  },
+  "reliability": {
+    "result": "evaluation/results/reliability.json",
+    "requires_real_redis_rq": true,
+    "requires_rootless_containers": true,
+    "requires_cross_user_api_test": true,
+    "requires_worker_restart": true,
+    "requires_artifact_recovery": true
+  },
+  "case_release_policy": {
+    "required_status": "sealed",
+    "minimum_reviewers": 2,
+    "adjudicator_required": true,
+    "release_eligible_metadata": true,
+    "sealed_gold_must_be_external_to_git": true
+  },
+  "release_gates": {
+    "maximum_fabricated_identifiers": 0,
+    "minimum_source_resolution": 0.95,
+    "minimum_claim_linkage": 1.0,
+    "minimum_top8_tool_recall": 0.95,
+    "minimum_argument_validity": 1.0,
+    "cross_user_access_denied": true,
+    "redis_rq_recovery_passed": true,
+    "rootless_container_runtime": true,
+    "worker_restart_passed": true,
+    "api_restart_persistence_passed": true,
+    "artifact_recovery_passed": true,
+    "stale_worker_detection_passed": true,
+    "cancellation_passed": true,
+    "transient_retry_passed": true,
+    "non_retryable_failure_passed": true
+  },
+  "secondary_components": {
+    "required_for_system_release": false,
+    "suites": ["tdc_admet", "posebusters"],
+    "note": "Component baselines are reported separately and do not replace end-to-end task success."
+  }
+}

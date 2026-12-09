@@ -1,0 +1,145 @@
+import sys
+import os
+import numpy as np
+import pandas as pd
+import torch
+from model.QSAR import QSAR
+
+if __name__ == "__main__":
+    # check GPU
+    print('CUDA available:', torch.cuda.is_available())  # Should be True
+    print('CUDA capability:', torch.cuda.get_arch_list()) 
+    print('GPU number:', torch.cuda.device_count())  # Should be > 0
+    # random_seed
+    training_random_seed = 1207
+    np.random.seed(training_random_seed)
+    torch.manual_seed(training_random_seed)
+    torch.cuda.manual_seed(training_random_seed) 
+    torch.cuda.manual_seed_all(training_random_seed)
+    # params
+    data_path = sys.argv[1]
+    ouroboros_path = sys.argv[2]
+    smiles_names = sys.argv[3]
+    label_info = sys.argv[4]
+    predictor_name = sys.argv[5]
+    label_dict = {}
+    for label in label_info.split(','):
+        label_dict[label.split(':')[0]] = label.split(':')[1]
+    # read datasets
+    train_data = pd.read_csv(f'{data_path}_scaffold_train.csv')
+    print(
+        f"{predictor_name} Training Set: Number=", 
+        len(train_data), 
+        )
+    val_data = pd.read_csv(f'{data_path}_scaffold_valid.csv')
+    print(
+        f"{predictor_name} Validation Set: Number=", 
+        len(val_data), 
+        )
+    test_data = pd.read_csv(f'{data_path}_scaffold_test.csv')
+    print(
+        f"{predictor_name} Test Set: Number=", 
+        len(test_data), 
+        )
+    # normalize data
+    task_type_list = []
+    for label in label_dict.keys():
+        max_value = train_data[label].max()
+        min_value = train_data[label].min()
+        if min_value == 0.0 and max_value == 1.0:
+            print(f'NOTE: binary {label}.')
+            task_type_list.append('binary')
+        else:
+            print(f'NOTE: regression {label} max value: {max_value}, min value: {min_value}.')
+            train_data[label] = train_data[label].apply(lambda x: (x - min_value) / (max_value - min_value))
+            val_data[label] = val_data[label].apply(lambda x: (x - min_value) / (max_value - min_value))
+            test_data[label] = test_data[label].apply(lambda x: (x - min_value) / (max_value - min_value))
+            task_type_list.append('regression')
+    if 'regression' in task_type_list and 'binary' in task_type_list:
+        task_type = 'regression'
+        print(f'NOTE: some label is regression, and some is binary. So we set {predictor_name} as regression model.')
+    elif 'regression' in task_type_list:
+        task_type = 'regression'
+        print(f'NOTE: all label is regression. So we set {predictor_name} as regression model.')
+    else:
+        task_type = 'binary'
+        print(f'NOTE: all label is binary. So we set {predictor_name} as binary classification model.')
+    # set hyper-parameters based on the number of training samples
+    if len(train_data) > 20000:
+        batch_size, learning_rate, batch_group = 128, 3.0e-5, 10
+    elif len(train_data) > 5000:
+        batch_size, learning_rate, batch_group = 96, 1.0e-5, 10
+    elif len(train_data) > 1000:
+        batch_size, learning_rate, batch_group = 64, 1.0e-5, 5
+    else:
+        batch_size, learning_rate, batch_group = 48, 1.0e-5, 5
+    ## create the encoder models
+    QSAR_model = QSAR(
+        model_name = ouroboros_path,
+        predictor_name = predictor_name,
+        batch_size = batch_size,
+        predictor_info = {
+            'smiles_name': smiles_names,
+            'task_type': task_type,
+            'label_dict': label_dict,
+        },
+        params = {
+            "hidden_dim": 12288, # between 2048 and 12288
+            "dropout_rate": 0.3 if task_type == 'binary' else 0.1, 
+            "activation": 'SiLU',
+            "projection_transform": 'Sigmoid',
+            "linear_projection": False
+        }
+    )
+    QSAR_model.fit(
+        train_data.sample(frac=1.0),
+        val_data,
+        epochs = (batch_group*2000*batch_size // len(train_data))+1,
+        learning_rate = learning_rate,
+        optim_type = 'AdamW',
+        weight_decay = 0.01,
+        patience = 60,
+        frozen_steps = 500, # 999999999999999
+        warmup_factor = 0.1, 
+        num_warmup_steps = batch_group*200,
+        T_max = batch_group*200,
+        batch_group = batch_group,
+        mini_epoch = batch_group*20,
+    )
+    ## test models
+    print('======== Job Report ========')
+    print(f'{predictor_name} Model performance: ')
+    test_res, test_score = QSAR_model.evaluate(test_data)
+    test_res.to_csv(
+        f"{predictor_name}_{os.path.basename(ouroboros_path)}_results.csv", 
+        index=True, 
+        header=True, 
+        sep=','
+    )
+
+
+    # save per-molecule predictions on test set
+    try:
+        pred_df = QSAR_model.predict_score(test_data, as_pandas=True)
+        # rename predicted columns to *_pred for clarity
+        pred_df = pred_df.rename(columns={c: f"{c}_pred" for c in pred_df.columns})
+        # include identifier and (if present) ground-truth columns
+        base_cols = []
+        if smiles_names in test_data.columns:
+            base_cols.append(smiles_names)
+        for lbl in label_dict.keys():
+            if lbl in test_data.columns and lbl not in base_cols:
+                base_cols.append(lbl)
+        merged = pd.concat([
+            test_data[base_cols].reset_index(drop=True) if len(base_cols)>0 else pd.DataFrame(index=pred_df.index),
+            pred_df.reset_index(drop=True)
+        ], axis=1)
+        per_sample_path = f"{predictor_name}_{os.path.basename(ouroboros_path)}_per_sample_predictions.csv"
+        merged.to_csv(per_sample_path, index=False)
+        print(f"NOTE: Saved per-sample predictions to {per_sample_path}")
+    except Exception as e:
+        print("WARN: Failed to save per-sample predictions:", e)
+
+
+    print(f"NOTE: {predictor_name} Test Score: {test_score} Val Score: {QSAR_model.best_model_score}")
+    print('============================')

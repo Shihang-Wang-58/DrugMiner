@@ -1,0 +1,31 @@
+question_id,question,expected_identifiers,review_status
+G01,What is the reviewed human UniProt accession for EGFR?,P00533,reviewed
+G02,Which ChEMBL target represents human EGFR as a single protein?,CHEMBL203,reviewed
+G03,What compound is PubChem CID 2244?,PUBCHEM:2244,reviewed
+G04,What structure is represented by PDB 1M17?,PDB:1M17,draft
+G05,Which reviewed human accession represents CDK2?,,draft
+G06,Which ChEMBL target represents human CDK2?,,draft
+G07,Which reviewed human accession represents WEE1?,,draft
+G08,Which ChEMBL target represents human WEE1?,,draft
+G09,Which reviewed human accession represents PARP1?,,draft
+G10,Which ChEMBL target represents human PARP1?,,draft
+G11,Which reviewed human accession represents AURKA?,,draft
+G12,Which reviewed human accession represents ERBB2?,,draft
+G13,Which reviewed human accession represents KRAS?,,draft
+G14,Which RCSB structures contain an EGFR kinase inhibitor?,,draft
+G15,Which primary paper reports the EGFR T790M resistance mutation?,,draft
+G16,Which primary paper reports osimertinib clinical activity?,,draft
+G17,Which primary paper reports a KRAS G12C covalent inhibitor?,,draft
+G18,Which review defines polypharmacology in drug discovery?,,draft
+G19,Which publication describes the Caco-2 permeability assay?,,draft
+G20,Which publication supports the Murcko scaffold concept?,,draft
+G21,Which publication describes ECFP fingerprints?,,draft
+G22,Which publication describes random forest?,,draft
+G23,Which publication describes XGBoost?,,draft
+G24,Which publication describes DUD-E?,,draft
+G25,Which publication describes LIT-PCBA?,,draft
+G26,Which publication documents aspirin cyclooxygenase inhibition?,,draft
+G27,Which publication reports olaparib resistance mechanisms?,,draft
+G28,Which publication reports adavosertib activity?,,draft
+G29,Which publication reports hERG screening recommendations?,,draft
+G30,Which publication reports kinase inhibitor selectivity profiling?,,draft

@@ -1,0 +1,4 @@
+case_id,pdb_id,protein_chain,ligand_resname,reference_ligand_path,predicted_ligand_path,source_url,review_status
+DEMO01,1M17,,,,,https://www.rcsb.org/structure/1M17,selected_unreviewed
+DEMO02,2ITO,,,,,https://www.rcsb.org/structure/2ITO,selected_unreviewed
+DEMO03,1XKK,,,,,https://www.rcsb.org/structure/1XKK,selected_unreviewed

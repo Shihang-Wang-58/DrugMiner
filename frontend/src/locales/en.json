@@ -1,0 +1,924 @@
+{
+  "common": {
+    "appName": "DrugMiner",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "copy": "Copy",
+    "download": "Download",
+    "upload": "Upload",
+    "back": "Back",
+    "next": "Next",
+    "search": "Search",
+    "clear": "Clear",
+    "reset": "Reset",
+    "close": "Close",
+    "yes": "Yes",
+    "no": "No",
+    "available": "Available",
+    "notInstalled": "Not Installed",
+    "startChat": "Start Chat",
+    "backToTools": "Back to Tools",
+    "default": "default",
+    "watchTutorial": "Watch Tutorial"
+  },
+  "nav": {
+    "home": "Home",
+    "tools": "Tools",
+    "about": "About",
+    "contact": "Help",
+    "playground": "Playground",
+    "docs": "API Docs",
+    "aiChat": "Agent",
+    "jobs": "Jobs"
+  },
+  "home": {
+    "title": "AI-Powered Drug Discovery",
+    "subtitle": "DrugMiner is your intelligent partner for small molecule drug discovery — powered by the advanced Ouroboros deep learning model, offering molecular analysis, ADMET prediction, and de novo molecule generation to accelerate your drug R&D journey.",
+    "heroTitle1": "Accelerate Small Molecule",
+    "heroTitle2": "Drug Discovery with AI",
+    "getStarted": "Start Agent",
+    "exploreTools": "Explore Tools",
+    "powerfulTools": "Powerful Discovery Tools",
+    "powerfulToolsDesc": "Access a comprehensive suite of molecular analysis and generation tools designed for modern drug discovery workflows.",
+    "whyChoose": "Why Choose DrugMiner?",
+    "whyChooseDesc": "Powered by the state-of-the-art Ouroboros deep learning technology, optimized for small molecule drug research and development.",
+    "readyToStart": "Ready to Start Discovering?",
+    "readyToStartDesc": "Start chatting with our AI assistant now to explore chemical space and design innovative drug molecules.",
+    "features": {
+      "moleculeAnalysis": {
+        "title": "Molecule Analysis",
+        "description": "Validate SMILES strings, visualize molecular structures, compute QED, SA Score, and drug-likeness metrics."
+      },
+      "similaritySearch": {
+        "title": "Similarity Search",
+        "description": "Rapidly discover structurally similar molecules in compound libraries using pharmacophore fingerprints or neural embeddings."
+      },
+      "propertyPrediction": {
+        "title": "ADMET Prediction",
+        "description": "Predict key pharmacokinetic properties including Caco-2 permeability, solubility, and lipophilicity using Ouroboros models."
+      },
+      "moleculeGeneration": {
+        "title": "Molecule Generation",
+        "description": "Intelligently design novel drug candidates through scaffold hopping, multi-objective optimization, and chemical space migration."
+      },
+      "virtualScreening": {
+        "title": "Virtual Screening",
+        "description": "Integrate Boltz2, AutoDock Vina and other docking methods to predict protein-ligand binding affinity and efficiently screen lead compounds."
+      },
+      "aiChat": {
+        "title": "Agent Assistant",
+        "description": "Interact with ReAct agent for natural language integration of all platform tools."
+      }
+    },
+    "highlights": {
+      "ouroborosModel": {
+        "title": "Ouroboros Model",
+        "description": "State-of-the-art molecular encoder for chemical space representation"
+      },
+      "fastPredictions": {
+        "title": "Fast Predictions",
+        "description": "GPU-accelerated inference for rapid property prediction"
+      },
+      "validatedModels": {
+        "title": "Validated Models",
+        "description": "Trained on Caco-2, Solubility, and Lipophilicity datasets"
+      },
+      "restfulApi": {
+        "title": "RESTful API",
+        "description": "Easy integration into your existing drug discovery pipelines"
+      }
+    }
+  },
+  "tools": {
+    "pageTitle": "Discovery Tools",
+    "pageDescription": "A comprehensive suite of AI-powered tools for molecular analysis and drug discovery.",
+    "openTool": "Open Tool",
+    "moleculeAnalysis": {
+      "title": "Molecule Analysis"
+    },
+    "similaritySearch": {
+      "title": "Similarity Search"
+    },
+    "propertyPrediction": {
+      "title": "Property Prediction"
+    },
+    "moleculeGeneration": {
+      "title": "Molecule Generation"
+    },
+    "virtualScreening": {
+      "title": "Virtual Screening"
+    },
+    "validation": {
+      "title": "Molecule Validation",
+      "description": "Validate SMILES strings and compute molecular descriptors including molecular weight, LogP, TPSA, and more.",
+      "features": {
+        "smiles": "SMILES validation",
+        "descriptors": "Molecular descriptors",
+        "standardization": "Standardization"
+      }
+    },
+    "similarity": {
+      "title": "Similarity Search",
+      "description": "Find structurally similar molecules from curated chemical databases using Ouroboros AI embeddings.",
+      "features": {
+        "embedding": "Embedding-based search",
+        "datasets": "Multiple datasets",
+        "topk": "Top-K results"
+      }
+    },
+    "ouroborosSimilarity": {
+      "title": "Ouroboros Similarity",
+      "description": "Compare two molecules or rank an uploaded SMILES list using Ouroboros_M1c embedding cosine similarity.",
+      "features": {
+        "pair": "Pair comparison",
+        "csv": "CSV target list",
+        "embedding": "M1c embeddings"
+      }
+    },
+    "prediction": {
+      "title": "Property Prediction",
+      "description": "Predict ADMET properties, toxicity, solubility, and bioactivity using validated deep learning models.",
+      "features": {
+        "caco2": "Caco-2 permeability",
+        "lipophilicity": "Lipophilicity",
+        "solubility": "Solubility",
+        "sa": "Synthetic accessibility"
+      }
+    },
+    "qsar": {
+      "title": "Custom QSAR Modeling",
+      "description": "Upload your own SMILES-property dataset, train an Ouroboros_M1c QSAR model, and review held-out test metrics.",
+      "features": {
+        "upload": "CSV upload",
+        "training": "User-trained model",
+        "metrics": "Test-set metrics"
+      }
+    },
+    "generation": {
+      "title": "Molecule Generation",
+      "description": "Generate novel drug-like molecules with desired properties using state-of-the-art generative models.",
+      "features": {
+        "denovo": "De novo generation",
+        "optimization": "Property optimization",
+        "scaffold": "Scaffold hopping",
+        "fusion": "Chemical fusion"
+      }
+    },
+    "screening": {
+      "title": "Virtual Screening",
+      "description": "Screen compound libraries using Boltz2 to predict protein-ligand binding affinity and identify promising lead compounds.",
+      "features": {
+        "affinity": "Affinity prediction",
+        "ranking": "Ranking algorithms",
+        "boltz2": "Boltz2 model"
+      }
+    },
+    "molecularDocking": {
+      "title": "Molecular Docking",
+      "description": "Run XDock molecular docking with uploaded targets and ligands, then download score matrices, reports, and full output archives.",
+      "features": {
+        "xdock": "XDock pipeline",
+        "targets": "Multi-target docking",
+        "report": "HTML and ZIP outputs"
+      }
+    }
+  },
+  "generation": {
+    "title": "Molecule Generation",
+    "subtitle": "Generate novel drug-like molecules using AI",
+    "inputSmiles": "Input SMILES (optional)",
+    "inputPlaceholder": "Enter a SMILES string as a starting point...",
+    "loadExample": "Load Example",
+    "generationMethod": "Generation Method",
+    "seedSmiles": "Seed SMILES",
+    "seedPlaceholder": "Enter a molecule SMILES to use as starting point",
+    "targetSmiles": "Target SMILES",
+    "targetPlaceholder": "Enter the target molecule SMILES for migration",
+    "selectNavigators": "Select optimization properties",
+    "poweredBy": "Powered by Ouroboros Model",
+    "poweredByDesc": "This uses the Ouroboros deep generative model for chemical space exploration. Generation may take 30-60 seconds depending on the number of molecules requested.",
+    "modes": {
+      "scaffoldHopping": {
+        "name": "Scaffold Hopping",
+        "description": "Generate molecules with similar pharmacophore but diverse structures"
+      },
+      "optimization": {
+        "name": "Property Optimization",
+        "description": "Optimize molecular properties using Ouroboros navigators"
+      },
+      "randomWalk": {
+        "name": "Random Walk",
+        "description": "Stochastic exploration in chemical space from seed molecule"
+      },
+      "migration": {
+        "name": "Chemical Migration",
+        "description": "Migrate from seed molecule towards a target structure"
+      },
+      "fusion": {
+        "name": "Chemical Fusion",
+        "description": "Fuse molecules from two target groups to create chimeric molecules"
+      }
+    },
+    "methods": {
+      "exploration": {
+        "name": "Chemical Exploration",
+        "description": "Explore chemical space around seed molecule"
+      },
+      "migration": {
+        "name": "Chemical Migration",
+        "description": "Migrate towards target properties"
+      },
+      "fusion": {
+        "name": "Chemical Fusion",
+        "description": "Combine features from multiple molecules"
+      }
+    },
+    "parameters": "Advanced Parameters",
+    "advancedParameters": "Advanced Parameters",
+    "numMolecules": "Number of Molecules",
+    "steps": "Generation Steps",
+    "stepsHint": "Number of optimization steps (100-1200)",
+    "temperature": "Temperature",
+    "temperatureHint": "Sampling temperature - higher values increase diversity (0.1-1.0)",
+    "replica": "Replica Number",
+    "replicaHint": "Number of replicas for generation (1-100)",
+    "learningRate": "Learning Rate",
+    "learningRateHint": "Learning rate for property optimization (1e-5 to 1e-4)",
+    "loudness": "Noise Level",
+    "loudnessHint": "Noise level for latent space exploration (0.1-0.8)",
+    "generate": "Generate Molecules",
+    "generating": "Generating...",
+    "results": "Generated Molecules",
+    "noResults": "No molecules generated yet",
+    "examples": "Examples",
+    "selected": "Selected",
+    "molecules": "molecules",
+    "fusionError": "Each fusion group must contain at least 1 molecule",
+    "fusionGroup1": "Target Group 1",
+    "fusionGroup2": "Target Group 2",
+    "fusionGroup1Placeholder": "Enter SMILES for group 1 (one per line)\nExample:\nCC(=O)Oc1ccccc1C(=O)O\nCCO",
+    "fusionGroup2Placeholder": "Enter SMILES for group 2 (one per line)\nExample:\nCCCCCCCCCCCCCCCC\nCCCCCC",
+    "fusionInfo": {
+      "title": "Chemical Fusion",
+      "description": "Fuse molecules from two target groups to create chimeric molecules that combine properties of both groups. Enter at least 1 SMILES per group."
+    }
+  },
+  "screening": {
+    "title": "Virtual Screening",
+    "subtitle": "Predict protein-ligand binding affinity using multiple docking methods",
+    "smilesInput": "Ligand SMILES List (one per line)",
+    "drawMolecule": "Draw",
+    "proteinSequence": "Protein Sequence (amino acids)",
+    "proteinPlaceholder": "Enter protein amino acid sequence (e.g., MKTAYIAKQRQ...)",
+    "loadExampleCompounds": "Load Example Compounds",
+    "loadExampleProtein": "Load Example Protein",
+    "topResults": "Number of Results to Return",
+    "predictAffinity": "Predict Binding Affinity",
+    "predictingAffinity": "Predicting affinity...",
+    "affinityResults": "Affinity Prediction Results",
+    "processedSuccess": "{{success}} / {{total}} ligands processed successfully",
+    "uploadCsv": "Upload CSV/TXT",
+    "csvHint": "Supports CSV format (requires SMILES column)",
+    "boltz2Info": {
+      "title": "Boltz2 Affinity Prediction",
+      "point1": "Uses deep learning structure prediction",
+      "point2": "Returns log10(IC50) in μM (lower = stronger)",
+      "point3": "Processing time: 1-10 minutes per ligand"
+    },
+    "vinaInfo": {
+      "point1": "Classic physics-based molecular docking",
+      "point2": "Returns binding energy (kcal/mol, lower = better)",
+      "point3": "Requires PDB ID or uploaded protein structure",
+      "point4": "Speed: ~1-5 minutes per ligand",
+      "examples": "Example proteins"
+    },
+    "diffdockInfo": {
+      "point1": "AI-driven molecular docking",
+      "point2": "Supports GPU acceleration",
+      "point3": "Suitable for high-throughput screening",
+      "point4": "Generates multiple docking poses"
+    },
+    "columns": {
+      "rank": "Rank",
+      "smiles": "SMILES",
+      "log10IC50": "log₁₀(IC50)",
+      "binderProb": "Binder Prob",
+      "strength": "Strength"
+    },
+    "strength": {
+      "veryStrong": "Very Strong",
+      "strong": "Strong",
+      "moderate": "Moderate",
+      "weak": "Weak",
+      "na": "N/A"
+    },
+    "emailNotification": {
+      "enable": "Send email notification when task completes",
+      "placeholder": "Enter your email address",
+      "hint": "Results will be sent to your email when long-running tasks complete"
+    },
+    "estimatedTime": "Estimated time",
+    "minutes": "minutes"
+  },
+  "prediction": {
+    "title": "Property Prediction",
+    "subtitle": "Predict molecular properties using Ouroboros QSAR models",
+    "inputSmiles": "Input SMILES",
+    "drawMolecule": "Draw",
+    "selectPredictor": "Property Predictor",
+    "loadingPredictors": "Loading available predictors...",
+    "noPredictors": "No predictors available. Please ensure the model directory contains trained predictors.",
+    "infoTitle": "Ouroboros QSAR Prediction",
+    "infoDesc": "Uses the trained Ouroboros property predictors to estimate molecular properties. Enter one SMILES per line or separate with commas.",
+    "placeholder": "Enter SMILES strings (one per line)\ne.g.:\nCC(=O)Oc1ccccc1C(=O)O\nCC(C)Cc1ccc(cc1)C(C)C(=O)O",
+    "inputHint": "Enter up to 100 SMILES strings, one per line",
+    "uploadCsv": "Upload CSV",
+    "loadExample": "Load Example",
+    "predict": "Predict Properties",
+    "predicting": "Predicting Properties...",
+    "results": "Prediction Results",
+    "taskType": "Task Type",
+    "errorNoSmiles": "Please enter at least one SMILES string",
+    "errorFailed": "Prediction failed. Please try again."
+  },
+  "about": {
+    "title": "DrugMiner Documentation",
+    "subtitle": "A comprehensive AI-powered platform for molecular analysis, property prediction, and de novo molecule generation using the Ouroboros deep learning model.",
+    "documentation": "Documentation",
+    "nav": {
+      "overview": "Platform Overview",
+      "userguide": "User Guide",
+      "architecture": "Model Architecture",
+      "features": "Key Features",
+      "api": "API Documentation",
+      "input": "Input Requirements",
+      "limitations": "Limitations",
+      "installation": "Local Installation"
+    },
+    "tech": {
+      "ouroboros": "Generative molecular model for scaffold hopping and optimization",
+      "pharmprofiler": "Pharmacophore fingerprint encoder",
+      "pytorch": "Deep learning framework",
+      "fastapi": "High-performance async API backend",
+      "react": "Modern reactive frontend framework",
+      "rdkit": "Cheminformatics toolkit"
+    },
+    "features": {
+      "analysis": {
+        "title": "Molecule Analysis",
+        "description": "Validate SMILES, visualize structures, compute QED, SA Score, and molecular properties."
+      },
+      "similarity": {
+        "title": "Similarity Search",
+        "description": "Find similar molecules using PharmProfiler fingerprints or Ouroboros deep embeddings."
+      },
+      "prediction": {
+        "title": "Property Prediction",
+        "description": "Predict Caco-2, Solubility, Lipophilicity using fine-tuned neural network predictors."
+      },
+      "generation": {
+        "title": "Molecule Generation",
+        "description": "Generate molecules with scaffold hopping, optimization, random walk, migration, and chemical fusion modes."
+      },
+      "screening": {
+        "title": "Virtual Screening",
+        "description": "Screen compound libraries using both pharmacophore and embedding-based similarity."
+      },
+      "agent": {
+        "title": "AI Agent",
+        "description": "ReAct-based agent for natural language interaction with all platform capabilities."
+      }
+    },
+    "api": {
+      "categories": {
+        "analysis": "Molecule Analysis",
+        "prediction": "Property Prediction",
+        "similarity": "Similarity Search",
+        "generation": "Molecule Generation",
+        "agent": "AI Agent"
+      },
+      "endpoints": {
+        "validate": "Validate SMILES and compute properties",
+        "encode": "Get molecular embeddings",
+        "cluster": "Cluster molecules by similarity",
+        "predict": "Predict molecular properties",
+        "available": "List available predictors",
+        "similarity": "Single molecule similarity search",
+        "batch": "Batch similarity screening",
+        "simple": "Generate molecules with Ouroboros",
+        "check": "Check molecule reconstruction",
+        "exploration": "Chemical space exploration",
+        "migration": "Chemical migration",
+        "fusion": "Molecular fusion",
+        "chat": "Chat with ReAct agent",
+        "tools": "List available agent tools"
+      }
+    },
+    "modes": {
+      "scaffold": {
+        "mode": "Scaffold Hopping",
+        "description": "Generate molecules with similar pharmacophore profiles but diverse 2D structures",
+        "useCase": "Finding novel scaffolds with similar activity"
+      },
+      "optimization": {
+        "mode": "Property Optimization",
+        "description": "Optimize molecular properties using trained predictors as navigators",
+        "useCase": "Improving ADMET properties while maintaining activity"
+      },
+      "randomwalk": {
+        "mode": "Random Walk",
+        "description": "Stochastic exploration in encoding space from seed molecule",
+        "useCase": "Exploring chemical diversity around a lead compound"
+      },
+      "migration": {
+        "mode": "Chemical Migration",
+        "description": "Transform seed molecule towards target molecule in encoding space",
+        "useCase": "Understanding structural transformation pathways"
+      }
+    },
+    "overview": {
+      "intro": "DrugMiner is a comprehensive web service platform designed to provide scalable, high-throughput molecular analysis, property prediction, and de novo molecule generation capabilities.",
+      "description": "The platform integrates state-of-the-art neural networks with an intelligent ReAct-based chat interface, enabling researchers to interact naturally with complex molecular analysis tools through natural language conversations.",
+      "capabilities": "Service Capabilities",
+      "imageCaption": "Ouroboros Molecular Foundation Model Architecture",
+      "demoVideo": "Demo Video",
+      "api": {
+        "title": "High-Performance API",
+        "description": "Scalable prediction and generation services with FastAPI"
+      },
+      "libraries": {
+        "title": "Compound Libraries",
+        "description": "Pre-indexed databases including MolGlueDB and diversity sets"
+      },
+      "agent": {
+        "title": "AI Agent",
+        "description": "ReAct-based agent for autonomous task execution"
+      },
+      "generative": {
+        "title": "Generative Model",
+        "description": "Ouroboros model for scaffold hopping and optimization"
+      },
+      "techStack": "Technology Stack"
+    },
+    "architecture": {
+      "description": "The Ouroboros model employs a sophisticated encoder-decoder architecture for molecular representation learning and generation. The system supports multiple operational modes through configurable generation strategies.",
+      "coreComponents": "Core Components",
+      "encoder": {
+        "title": "Molecular Encoder",
+        "description": "Deep neural network that maps molecular structures to continuous latent representations, capturing both structural and pharmacophore features."
+      },
+      "decoder": {
+        "title": "Decoder/Generator",
+        "description": "Autoregressive model that generates valid SMILES strings from latent space representations, ensuring chemical validity."
+      },
+      "predictors": {
+        "title": "Property Predictors",
+        "description": "Fine-tuned neural network heads for predicting ADMET properties including Caco-2 permeability, solubility, and lipophilicity."
+      },
+      "pooling": {
+        "title": "Pooling Layer",
+        "description": "Aggregation mechanism that combines token-level representations into fixed-size molecular embeddings for downstream tasks."
+      },
+      "generationModes": "Generation Modes"
+    },
+    "apiDoc": {
+      "description": "DrugMiner provides a RESTful API for programmatic access to all platform capabilities. All endpoints accept JSON payloads and return JSON responses.",
+      "method": "Method",
+      "endpoint": "Endpoint",
+      "descriptionCol": "Description",
+      "interactiveTitle": "Interactive API Docs:",
+      "interactiveDesc": "Visit /api/docs for interactive Swagger documentation with request/response examples."
+    },
+    "input": {
+      "smiles": {
+        "title": "SMILES Input",
+        "valid": "Valid SMILES string format",
+        "canonical": "Canonical or isomeric SMILES supported",
+        "stereo": "Stereochemistry preserved when specified",
+        "auto": "Automatic validation and canonicalization"
+      },
+      "generation": {
+        "title": "Generation Parameters",
+        "replica": "Replica Number",
+        "steps": "Steps",
+        "temp": "Temperature",
+        "noise": "Noise Level",
+        "lr": "Learning Rate"
+      },
+      "similarity": {
+        "title": "Similarity Search",
+        "single": "Single or multiple query SMILES",
+        "method": "PharmProfiler or Ouroboros Embedding method",
+        "topk": "Configurable top-K results (1-100)",
+        "libraries": "Multiple compound libraries available"
+      },
+      "prediction": {
+        "title": "Property Prediction",
+        "caco2": "Caco-2 permeability prediction",
+        "solubility": "Aqueous solubility prediction",
+        "lipo": "Lipophilicity (LogP) prediction",
+        "batch": "Batch prediction supported"
+      }
+    },
+    "limitations": {
+      "title": "Limitations & Best Practices",
+      "current": {
+        "title": "Current Limitations",
+        "items": [
+          "Generation quality depends on seed molecule complexity",
+          "Property predictors trained on limited ADMET endpoints",
+          "Large molecules may have slower processing times",
+          "Concurrent generation tasks may queue",
+          "Model best suited for drug-like chemical space"
+        ]
+      },
+      "bestPractices": {
+        "title": "Best Practices",
+        "items": [
+          "Use valid canonical SMILES for best results",
+          "Start with default parameters, then optimize",
+          "Check molecule reconstruction before generation",
+          "Use appropriate similarity method for your use case",
+          "Validate generated molecules experimentally"
+        ]
+      }
+    },
+    "installation": {
+      "description": "DrugMiner can be deployed locally for development or private use. The following instructions will help you set up the complete platform.",
+      "requirements": "System Requirements",
+      "hardware": {
+        "title": "Hardware",
+        "min": "minimum",
+        "storage": "Storage",
+        "gpu": "Optional (NVIDIA CUDA for faster inference)"
+      },
+      "software": {
+        "title": "Software",
+        "frontend": "for frontend"
+      },
+      "quickStart": "Quick Start"
+    },
+    "links": {
+      "github": "Explore the tools",
+      "githubDesc": "Open the molecular discovery toolbox",
+      "apiDocs": "API Documentation",
+      "apiDocsDesc": "Interactive Swagger docs"
+    }
+  },
+  "contact": {
+    "title": "Help & Resources",
+    "subtitle": "Explore the tools, learn the workflows, and start your next discovery task.",
+    "guideTitle": "User guide",
+    "guideDescription": "Learn how to prepare inputs and use the molecular discovery tools.",
+    "toolsTitle": "Explore tools",
+    "toolsDescription": "Analyze molecules, screen compounds, and inspect structures.",
+    "agentTitle": "Ask the Agent",
+    "agentDescription": "Describe a research question and work through it with the Agent.",
+    "apiTitle": "API reference",
+    "apiDescription": "Explore the endpoints available on this DrugMiner instance."
+  },
+  "validation": {
+    "title": "Molecule Analysis",
+    "subtitle": "Visualize molecules and compute RDKit molecular descriptors",
+    "inputSmiles": "SMILES String",
+    "drawMolecule": "Draw Molecule",
+    "placeholder": "Enter a SMILES string, e.g., CCO for ethanol",
+    "tryExample": "Try an example:",
+    "analyze": "Analyze Molecule",
+    "analyzing": "Analyzing...",
+    "valid": "Valid",
+    "invalid": "Invalid",
+    "results": "Analysis Results",
+    "structure": "Molecular Structure",
+    "properties": "Molecular Properties"
+  },
+  "similarity": {
+    "title": "Similarity Search",
+    "subtitle": "Find similar molecules in compound libraries",
+    "querySmiles": "Query SMILES",
+    "profileSmiles": "Profile SMILES (one per line)",
+    "drawMolecule": "Draw Molecule",
+    "selectMethod": "Search Method",
+    "selectLibrary": "Compound Library",
+    "fingerprintType": "Fingerprint Type",
+    "topK": "Number of Results",
+    "numResults": "Number of Results",
+    "search": "Search",
+    "searching": "Searching...",
+    "searchSimilar": "Search Similar Molecules",
+    "results": "Search Results",
+    "noResults": "No similar molecules found",
+    "examples": "Examples",
+    "methods": {
+      "fingerprint": {
+        "name": "Molecular Fingerprints",
+        "description": "Fast similarity using fingerprint-based methods (single query)"
+      },
+      "ouroboros": {
+        "name": "Ouroboros Embedding",
+        "description": "AI-powered similarity using neural embeddings (single query)"
+      },
+      "pharmprofile": {
+        "name": "PharmProfiler",
+        "description": "Ouroboros pharmacophore profile screening (multi-molecule profile)"
+      }
+    },
+    "fingerprints": {
+      "morgan": {
+        "name": "Morgan (ECFP4)",
+        "description": "Extended-Connectivity Fingerprints"
+      },
+      "rdkit": {
+        "name": "RDKit",
+        "description": "RDKit topological fingerprints"
+      },
+      "maccs": {
+        "name": "MACCS Keys",
+        "description": "166 structural key-based fingerprints"
+      }
+    },
+    "placeholder": {
+      "single": "Enter a SMILES string to search for similar molecules",
+      "multi": "Enter multiple SMILES (one per line) to define a pharmacophore profile\ne.g.:\nCn1cnc2c1c(=O)n(c(=O)n2C)C\nCC(=O)Oc1ccccc1C(=O)O"
+    },
+    "libraryPath": "Libraries from pre-defined compound library",
+    "searchingLibrary": "Searching compound library..."
+  },
+  "chat": {
+    "title": "DrugMiner",
+    "subtitle": "AI Drug Discovery Assistant",
+    "welcome": "👋 Hello! I'm **DrugMiner**, your AI-powered drug discovery assistant.\n\nI can help you with:\n- 🧪 **Molecule Validation** - Check SMILES and compute properties\n- 🔍 **Similarity Search** - Find similar compounds in databases\n- 📊 **Property Prediction** - Predict ADMET and other properties\n- ⚗️ **Molecule Generation** - Design novel molecules\n- 🎯 **Virtual Screening** - Screen compound libraries\n\nJust describe what you'd like to do, and I'll guide you through the process!",
+    "placeholder": "Type your message...",
+    "send": "Send",
+    "generateReport": "Generate Report",
+    "clearChat": "Clear Chat",
+    "loadingConversation": "Loading conversation...",
+    "taskResumed": "Resuming task...",
+    "examples": {
+      "title": "Example Prompts",
+      "validate": "Validate the molecule CCO (ethanol)",
+      "predict": "Predict the solubility of aspirin",
+      "search": "Find molecules similar to caffeine",
+      "generate": "Generate 5 drug-like molecules"
+    }
+  },
+  "footer": {
+    "copyright": "© 2025 All Rights Seserved by Intelligent Drug Design and Discovery Lab.",
+    "builtWith": "Built with Ouroboros Molecular Foundation Model",
+    "madeBy": "DrugMiner"
+  },
+  "language": {
+    "en": "English",
+    "zh": "中文",
+    "switchTo": "Switch to"
+  },
+  "email": {
+    "notification": "Email Notification",
+    "enterEmail": "Enter email address",
+    "enableNotification": "Send email notification when task completes",
+    "sendResults": "Send results to email",
+    "sent": "Email sent",
+    "failed": "Failed to send"
+  },
+  "jobs": {
+    "title": "Job Status",
+    "subtitle": "Monitor and manage your submitted tasks",
+    "searchPlaceholder": "Search jobs by ID or type...",
+    "allTypes": "All Types",
+    "allStatuses": "All Statuses",
+    "autoRefresh": "Auto Refresh",
+    "refresh": "Refresh",
+    "clearCompleted": "Clear Completed",
+    "noJobs": "No jobs found",
+    "confirmDelete": "Are you sure you want to delete this job?",
+    "confirmClearCompleted": "Are you sure you want to clear all completed jobs?",
+    "stats": {
+      "total": "Total",
+      "pending": "Pending",
+      "running": "Running",
+      "completed": "Completed",
+      "failed": "Failed"
+    },
+    "status": {
+      "pending": "Pending",
+      "running": "Running",
+      "completed": "Completed",
+      "failed": "Failed",
+      "cancelled": "Cancelled"
+    },
+    "columns": {
+      "id": "Job ID",
+      "type": "Type",
+      "status": "Status",
+      "submitted": "Submitted",
+      "progress": "Progress",
+      "actions": "Actions"
+    },
+    "details": "Job Details",
+    "result": "Result",
+    "error": "Error",
+    "createdAt": "Created",
+    "updatedAt": "Updated",
+    "email": "Notification Email",
+    "viewInChat": "View in Chat",
+    "viewInChatHint": "View the full response in the Agent chat page",
+    "downloadResult": "Download Result",
+    "expiresAt": "Expires"
+  },
+  "taskInfo": {
+    "jobId": "Task ID",
+    "jobIdHint": "Results saved for 48 hours. View and download in Job Status page.",
+    "viewJobStatus": "View Job Status",
+    "previousJobs": "Previous Tasks",
+    "clickToLoad": "Click to load results",
+    "loadingResults": "Loading results...",
+    "noResults": "No results found for this task",
+    "loadError": "Failed to load task results"
+  },
+  "moleculeDrawer": {
+    "externalEditors": "External Molecule Editors",
+    "securityNote": "Due to browser security restrictions, the embedded editor may not work. Please use external editors below:",
+    "recommended": "Recommended",
+    "drawInstructions": "Draw molecule in external editor → Export SMILES → Switch to 'SMILES' mode and paste",
+    "switchToSmiles": "Switch to SMILES Input Mode",
+    "cannotDisplay": "Cannot display molecule structure",
+    "checkFormat": "Please check if the SMILES format is correct",
+    "draw": "Draw",
+    "smiles": "SMILES",
+    "enterSmiles": "Enter SMILES to view molecule structure",
+    "orSelectExample": "Or select from example molecules",
+    "exampleMolecules": "Example Molecules",
+    "copyFromEditor": "(Copy from editor)",
+    "pasteSmiles": "Paste SMILES from editor here...",
+    "enterSmilesString": "Enter SMILES string...",
+    "clear": "Clear",
+    "externalEditor": "External Editor",
+    "cancel": "Cancel",
+    "useThisMolecule": "Use This Molecule"
+  },
+  "guide": {
+    "title": "Tool Usage Guide",
+    "description": "Detailed documentation for each tool including input/output parameters and best practices.",
+    "inputs": "Inputs",
+    "outputs": "Outputs",
+    "required": "required",
+    "default": "default",
+    "tips": "Tips",
+    "warning": "Warning",
+    "example": "Example Input",
+    "videoTutorial": {
+      "title": "Video Tutorials",
+      "description": "Watch these videos to learn how to use DrugMiner effectively.",
+      "notSupported": "Your browser does not support the video tag.",
+      "videos": {
+        "agent": {
+          "title": "AI Agent Tutorial",
+          "description": "Learn how to interact with the DrugMiner AI Agent"
+        },
+        "similarity": {
+          "title": "Similarity Search",
+          "description": "Find similar molecules in compound libraries"
+        },
+        "generation": {
+          "title": "Molecule Generation",
+          "description": "Generate novel molecules with desired properties"
+        },
+        "property": {
+          "title": "Property Prediction",
+          "description": "Predict molecular properties and ADMET"
+        },
+        "analysis": {
+          "title": "Molecular Analysis",
+          "description": "Analyze and visualize molecular structures"
+        }
+      }
+    },
+    "tools": {
+      "validation": {
+        "title": "Molecule Validation & Analysis",
+        "description": "Validate SMILES and compute molecular properties",
+        "inputs": {
+          "smiles": "A valid SMILES string representing a molecule"
+        },
+        "outputs": {
+          "valid": "Whether the SMILES is chemically valid",
+          "canonical": "Standardized canonical SMILES representation",
+          "properties": "Computed molecular properties (MW, LogP, TPSA, etc.)",
+          "image": "Base64-encoded molecule structure image"
+        },
+        "tips": "Always validate SMILES before using them in other tools. Invalid SMILES will cause errors in downstream analysis."
+      },
+      "similarity": {
+        "title": "Similarity Search",
+        "description": "Find similar molecules in compound libraries",
+        "inputs": {
+          "query": "Query molecule SMILES string",
+          "method": "Search method: fingerprint (fast), ouroboros (semantic), or pharmprofile (multi-molecule)",
+          "library": "Compound library to search (e.g., MolGlueDB, commercial)",
+          "topk": "Number of similar molecules to return",
+          "fptype": "Fingerprint type for fingerprint method"
+        },
+        "outputs": {
+          "results": "List of similar molecules with SMILES and metadata",
+          "scores": "Similarity scores (0-1, higher is more similar)"
+        },
+        "tips": "Use 'ouroboros' method for pharmacologically meaningful similarity. Use 'fingerprint' for fast structural similarity."
+      },
+      "prediction": {
+        "title": "Property Prediction",
+        "description": "Predict ADMET properties using trained models",
+        "inputs": {
+          "smiles": "List of SMILES strings (one per line or comma-separated)",
+          "predictor": "Property predictor to use"
+        },
+        "outputs": {
+          "predictions": "Predicted property values for each molecule",
+          "tasktype": "Whether the prediction is classification or regression"
+        },
+        "tips": "Caco-2 values are in log scale. Higher values indicate better permeability. Models are trained on drug-like chemical space."
+      },
+      "generation": {
+        "title": "Molecule Generation",
+        "description": "Generate novel molecules using AI",
+        "inputs": {
+          "seed": "Starting molecule SMILES for generation",
+          "target": "Target molecule SMILES (only for migration mode)",
+          "mode": "Generation mode: scaffold_hopping, optimization, random_walk, or migration",
+          "replica": "Number of independent generation runs (more = more diverse results)",
+          "steps": "Number of optimization steps (more = more refined results)",
+          "navigators": "Property predictors to optimize towards",
+          "temp": "Sampling temperature (higher = more diverse)",
+          "loudness": "Noise level for latent space exploration"
+        },
+        "outputs": {
+          "molecules": "List of generated molecule SMILES",
+          "similarity": "Similarity scores to seed molecule",
+          "properties": "Computed properties of generated molecules"
+        },
+        "tips": "Start with default parameters. Use scaffold_hopping for diverse analogs, optimization for property improvement.",
+        "warning": "Generation is computationally intensive and may take 1-10 minutes depending on parameters. Start with low replica_num (3) and steps (200)."
+      },
+      "screening": {
+        "title": "Virtual Screening (Boltz2)",
+        "description": "Predict protein-ligand binding affinity",
+        "inputs": {
+          "smiles": "List of ligand SMILES to screen",
+          "protein": "Protein amino acid sequence",
+          "topk": "Number of top results to return"
+        },
+        "outputs": {
+          "rankings": "Ligands ranked by predicted affinity",
+          "ic50": "Predicted log10(IC50) values in μM",
+          "binder": "Probability of being a binder (0-1)"
+        },
+        "tips": "Lower log10(IC50) indicates stronger binding. Values below 1.0 (< 10 μM) are typically considered active.",
+        "warning": "Boltz2 predictions take 1-10 minutes per ligand. Use email notification for large screens."
+      },
+      "agent": {
+        "title": "Agent Assistant",
+        "description": "Natural language interface to all tools",
+        "inputs": {
+          "message": "Your question or task description in natural language",
+          "history": "Previous conversation history for context"
+        },
+        "outputs": {
+          "response": "AI assistant response with analysis and results",
+          "toolcalls": "List of tools called by the agent"
+        },
+        "tips": "Be specific about what you want. Include SMILES strings directly. Ask about limitations and suggest alternatives."
+      }
+    },
+    "generalTips": {
+      "title": "General Best Practices",
+      "tip1": "Always validate SMILES before using them in other tools",
+      "tip2": "Check molecule reconstruction quality before generation",
+      "tip3": "Use default parameters first, then optimize based on results",
+      "tip4": "For large datasets, consider using batch endpoints or email notifications",
+      "tip5": "Generation and screening tasks are GPU-intensive and may take several minutes"
+    }
+  },
+  "progress": {
+    "title": "Task Progress",
+    "running": "Task in progress",
+    "initializing": "Initializing...",
+    "steps": "steps",
+    "stage": {
+      "pending": "Pending",
+      "loading_model": "Loading Model",
+      "preprocessing": "Preprocessing",
+      "generating": "Generating",
+      "post_processing": "Processing",
+      "completed": "Completed",
+      "failed": "Failed"
+    },
+    "estimatedTime": "Estimated time",
+    "elapsedTime": "Elapsed time",
+    "modelLoadingNote": "Model loading typically takes 30-60 seconds on first run",
+    "generationNote": "Generation time depends on the number of steps and replicas"
+  }
+}
